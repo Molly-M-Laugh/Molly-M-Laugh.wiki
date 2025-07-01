@@ -1,8 +1,8 @@
 Welcome to my wiki page, where you'll find a catalog of all my past and current projects! Due to some course restrictions on code, that they either not be uploaded or be kept private, descriptions of the assignment implementations will be added, but without code. The week of the 4th, I will be updating this page with these project descriptions
 
-## Projects
+# Projects
 
-# Classwork:
+## Classwork:
 
 **Computers in Engineering**, __C++__, Spring 2023
 
@@ -28,4 +28,4 @@ Welcome to my wiki page, where you'll find a catalog of all my past and current 
 
 
 
-# Personal or Outside-of-Class Projects
+## Personal or Outside-of-Class Projects
