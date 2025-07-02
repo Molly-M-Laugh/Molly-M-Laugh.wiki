@@ -1,4 +1,6 @@
-Welcome to my wiki page, where you'll find a catalog of all my past and current projects! Due to some course restrictions on code, that they either not be uploaded or be kept private, descriptions of the assignment implementations will be added, but without code. The week of the 4th, I will be updating this page with these project descriptions
+Welcome to my wiki page, where you'll find a catalog of all my past and current projects! Due to some course restrictions on code, that they either not be uploaded or be kept private, descriptions of the assignment implementations will be added, but without code. The week of the 4th, I will be updating this page with these project descriptions.
+
+As of July 1st, first making a catalog of class projects, before moving to page creation. Then, will catalog personal or non-class projects, and add their pages.
 
 # Projects
 
@@ -6,26 +8,54 @@ Welcome to my wiki page, where you'll find a catalog of all my past and current 
 
 **Computers in Engineering**, __C++__, Spring 2023
 
+[HW1](), C++ Basic Concept Refresh, via Reading and Plotting a 2-row Data File
 
+[HW2](), Introduction to Class Creation and Print Tests via Simulating Fractions
+
+[HW3](), Introduction to .h and .cpp Files, via a Simplified Mathler Class
+
+[HW4](), Introduction to Keyboard Inputs and Setup for HW5 via xy-Coordinate Initiation with Namespace sf and SFML
+
+[HW5](), Basics of SFML Library via Building on a Simplified Doodle Jump C++ Template
+
+[HW6](), Introducton to Pointers, Constructors, Copy Constructors, and Destructors via .h and .cpp Class Hierarchy
+
+[HW7](), SFML with Pointers to Cause Appropraiate Class Actions, via building on a Simplified Asteroids Template
+
+[HW8](), Cummination of Previous HW Topics and New Structural Topics, via Doubly-Linked List Node Class
 
 **Bio-imaging and Bioinformatics**, __Python__, Spring 2024
 
-
+- Need access to laptop, will list shortly
 
 **Introduction to Software Design**, __Java__, Fall 2024
 
-
+- Need access to laptop, will list shortly
 
 **Embedded Systems**, __Assembly Language, C__, Spring 2025
 
+[Lab1](), Introduction to Assembly Language via a Blinking nop-Based Timing Program
 
+[Lab2](), Introduction to Asynchronous Input via a Push Button Time-Based, 8-Digit Display Hexadecimal Incrementer/Decrementer
+
+[Lab3](), Introduction to Interrupts by Adding an Rotary Pulse Generator (RPG) to Lab2 Setup
+
+[Lab4](), Introduction to PWM by Adding a Fan and Changing 8-Digit Display to an LCD 
+
+[Lab5](), Introduction to C and Digital Communication via Analog-to-Digital and Digital-to-Analog Conversions
+
+[Final Project](), Group Chosen Lab Assignment, Causing of a Group-Made Caterpillar Robot to Move
 
 **Computer Architecture**, __Verilog__, Spring 2025
 
+[Part1](), Implementation of Interior Computer Architecture
 
+[Part2](), Adding of Memory Storage to Part 1
+
+[Part3](), Adding of Further Memory Modules to Part 2
 
 **Contemporary Topics in Electrical and Computer Engineering**, __Python__, Spring 2025
 
-
+[Data Analysis Project](), a Collection of Functions for Seaborns Data Analysis and an Introduction to ML Decision Tree Implementation
 
 ## Personal or Outside-of-Class Projects
