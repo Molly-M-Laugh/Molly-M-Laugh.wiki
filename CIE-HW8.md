@@ -16,9 +16,13 @@ The Node class .h file has all methods and constructors declared public and all 
 
 The Node class .cpp file contains the implementation of the constructor and methods. There is only one constructor method, with the variables assigned directly to what is passed in. The associated variables are assigned directly to whatever value is passed to their setter method, and are returned exactly as assigned in their getter methods. The print statement prints a combination of a string and a call to _value_'s getter method.
 
-- More MyList detail will be added shortly
+Next, the MyList class .h file has all methods, constructors, and destructors declared public and the one variable declared private. Further specifics include that unlike the Node class, the one getter method is not declared const, as stated before, an additional method **setCurrent** was added for the purpose of simplified testing, and there is only one constructor and destructor declared, both with no arguments.
 
-The main.cpp file consists of printed string tests for the Node and then MyList methods, constructors, and destructors. Node methods were tested once, and the constructor was tested for no inputs and all inputs used. The MyList constructor was tested once, and as the doubly-linked lists were built to test both the **clear** method and destructor, **printAscending** and **printDescending** were called repeatedly. String statements stating the expected outcome and the actual outcome were used for debegging and showing proper function.
+The MyList class .cpp file contains the implementation of the constructor, destructor, and methods. There is only one constructor method, with _current_ set to nullptr. The getter method returns the value of _current_. 
+
+- Further method specifics will be added shortly.
+
+Lastly, the main.cpp file consists of printed string tests for the Node and then MyList methods, constructors, and destructors. Node methods were tested once, and the constructor was tested for no inputs and all inputs used. The MyList constructor was tested once, and as the doubly-linked lists were built to test both the **clear** method and destructor, **printAscending** and **printDescending** were called repeatedly. String statements stating the expected outcome and the actual outcome were used for debegging and showing proper function.
 
 ## CodeDocs, Source Code
 
