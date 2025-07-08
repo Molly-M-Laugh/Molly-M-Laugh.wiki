@@ -8,7 +8,7 @@ As of July 1st, first making a catalog of class projects, before moving to page 
 
 **Computers in Engineering**, __C++__, Spring 2023
 
-[HW1](), C++ Basic Concept Refresh, via Reading and Plotting a 2-row Data File
+[HW1](https://github.com/Molly-M-Laugh/Molly-M-Laugh/wiki/CIE-HW1), C++ Basic Concept Refresh, via Reading and Plotting a 2-row Data File
 
 [HW2](), Introduction to Class Creation and Print Tests via Simulating Fractions
 
