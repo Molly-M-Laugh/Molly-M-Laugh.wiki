@@ -10,7 +10,7 @@ As of July 1st, first making a catalog of class projects, before moving to page 
 
 [HW1](https://github.com/Molly-M-Laugh/Molly-M-Laugh/wiki/CIE-HW1), C++ Basic Concept Refresh, via Reading and Plotting a 2-row Data File
 
-[HW2](), Introduction to Class Creation and Print Tests via Simulating Fractions
+[HW2](https://github.com/Molly-M-Laugh/Molly-M-Laugh/wiki/CIE-HW2), Introduction to Class Creation and Print Tests via Simulating Fractions
 
 [HW3](), Introduction to .h and .cpp Files, via a Simplified Mathler Class
 
