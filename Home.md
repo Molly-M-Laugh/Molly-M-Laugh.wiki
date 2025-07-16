@@ -12,7 +12,7 @@ As of July 1st, first making a catalog of class projects, before moving to page 
 
 [HW2](https://github.com/Molly-M-Laugh/Molly-M-Laugh/wiki/CIE-HW2), Introduction to Class Creation and Print Tests via Simulating Fractions
 
-[HW3](), Introduction to .h and .cpp Files, via a Simplified Mathler Class
+[HW3](https://github.com/Molly-M-Laugh/Molly-M-Laugh/wiki/CIE-HW3), Introduction to .h and .cpp Files, via a Simplified Mathler Class
 
 [HW4](), Introduction to Keyboard Inputs and Setup for HW5 via xy-Coordinate Initiation with Namespace sf and SFML
 
