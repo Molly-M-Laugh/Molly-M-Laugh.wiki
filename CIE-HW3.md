@@ -1,0 +1,25 @@
+# CIE HW3 Overview
+
+[Home](https://github.com/Molly-M-Laugh/Molly-M-Laugh/wiki)
+
+## Problem Statement
+
+This assignment is to be done across two weeks, with three required sections and one optional, all to create a simplified version of the online game Mathler. As background, this game is like Wordle, but guessing equations of five characters rather than five-letter words, over six guesses. The only characters normally are 0-9, +, -, *, and /, with guesses inputted on a press of enter. An entered guess would show characters in the correct spot as green, characters in the incorrect spot as yellow, and gray characters as completely incorrect to the equation. They also have some other rules, such as a character can appear multiple times, division and multiplication occur before addition and subtraction, and that commutative answers are acceptable and are auto-corrected for their proper order.
+
+The first section of the class implementation consists of creating a Mathler class using .h and .cpp files separate from main.cpp. The Mathler class should include and have documentation for a private string _secretEquation_ (which is a string that the user's tries to guess, of characters 0-9, +, -, *, / and 5 characters total), getter and setter methods for _secretEquation_, a constructor that calls the _secretEquation_ setter, and a method **printEquation**. Two helper functions should also be in these files, with **isValidEquation** and **evaluateEquation** both taking in a string, but they respectively return a boolean or a int value of the equation that should be in the string. Main.cpp should include tests for all these methods and the constructor.
+
+Next, the second section of the class implementation should see that the Mathler class has an additional function of **generateRandomEquation**, which returns a randomly generated int value. Add documentation and tests for this function as well.
+
+Following up, the third section of the class implementation should contain and document two new variables and three new methods in the Mathler class, and one outside variable. These class variables should be a private int _guessNum_ to track the number of guesses made so far, and a vector<string> _guess_ to track the past equation guesses made. Outside the class should be const int _MAX\_GUESS\_NUM_ = 6, which represents the maximum number of guesses allowed. For methods inside the class, there should be: a getter method for _guessNum_; a **makeGuess** method that, if valid, adds to the vector _guess_ and increases _guessNum_ if doesn't match, or there will be a statement if run out of guesses or got match; and **printFeedback** in which all guesses should be put into vector. 
+
+Within Main.cpp, edge cases should be tested for these three new methods. Specifically, **printFeedback** should be additionally be tested after all other tests, in which a list of instructions for playing game should be printed to the user, a Mathler object should be instantiated, and a while loop should run so that the user can guess up to 6 times. A user in this time should be able to make guesses, see the number of guesses made, and have printed to them each guess made overall after a guess is declared. This loop should  end if the user gets the correct equation, or they ran out of guesses. Both options should have feedback at the end if they won or lost the game.
+
+Finally, there are some optional implementations to the Mathler class if so desired. They include: a private vector<string> _feedback_, to track correctness of the last made guess; modifying _makeGuess_ so that users are told what positions matched, mismatched, or are wrong; modifying _printGuess_ so the feedback vector is printed after the previous guesses made are; boolean arrays _availableDigit_[10] and _availableOperation_[3] to track the available characters; modifying original constructor so that all entries of _availableDigit_ and _availableOperation_ are true; modifying _makeGuess_ again,  to change _availableDigit_ and _availableOperation_ to false if an invalid character is guessed; a method _printAvailableDigitsAndOperations_ of _availableDigit_ and _availableOperation_ items still left to guess; and within the game's while loop, call _printAvailableDigitsAndOperations_ after each guess.
+
+## Developer Documentation
+
+## CodeDocs, Source Code
+
+Due to the restrictions of the course (ENGR:2730), code is allowed to be uploaded to GitHub, but must be a private repository. Thus, both code documents and source code are unable to be provided in this public repository.
+
+## User Documentation
