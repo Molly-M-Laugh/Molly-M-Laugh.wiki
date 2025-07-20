@@ -18,6 +18,8 @@ Finally, there are some optional implementations to the Mathler class if so desi
 
 ## Developer Documentation
 
+For specifics of the class, the variable outside the class is the int _MAX\_GUESS\_NUM_, which tracks the number of guesses allowed to the user, and is where 6 is currently stored and should match any **getGuessNum** check for the end of the game. 
+
 -Will add shortly
 
 ## CodeDocs, Source Code
@@ -26,10 +28,12 @@ Due to the restrictions of the course (ENGR:2730), code is allowed to be uploade
 
 ## User Documentation
 
-The Mathler class represents a simplified version of the game, Mathler, that contains the methods and variables needed to run the game in another class or main.cpp. This version of Mathler gives the user 6 tries to guess the equation, which should be a string of five characters (with no spaces) containing only 0-9, +, -, *, and / that form a valid equation. This means a number must begin and end the string, though 00-09 are not valid in this implementation. After each guess, previous guesses will appear, along with a ! if the character was in the correct spot, @ if the character is in the incorrect spot, and . if the character is incorrect/doesn't appear in the equation.
+The Mathler class represents a simplified version of the game, Mathler, that contains the methods and variables needed to run the game in another class or main.cpp. This version of Mathler gives the user 6 tries to guess the equation, which should be a string of five characters (with no spaces) containing only 0-9, +, -, and * that form a valid equation. This means a number must begin and end the string, though 00-09 are not valid random generations in this implementation. After each guess, previous guesses will appear, along with a ! if the character was in the correct spot, @ if the character is in the incorrect spot, and . if the character is incorrect/doesn't appear in the equation.
 
-To implement the Mathler class, main.cpp should have #include "Mathler.h" and the program folder should contain both Mathler.h and .cpp files. Namespace std is used. The .h file contains the declarations, while the .cpp file contains the Mathler class implementation. To start a game, declare a Mathler object and call **setSecretEqu** with a valid equation string. ...
+To implement the Mathler class, main.cpp should have #include "Mathler.h" and the program folder should contain both Mathler.h and .cpp files. Namespace std is used. The .h file contains the declarations, while the .cpp file contains the Mathler class implementation. To start a game, declare a Mathler object and either continue (as a random equation is automatically generated on object creation), or call **setSecretEqu** with a valid equation string that someone has to input. Then have a while loop that checks for the Mathler object has reached the max numbers of guesses and the equation hasn't been found. This should consist of **getGuessNum** being checked for while it is not 6, with guesses counting from 0, and **getSecretEqu** being compared to an input string. The while loop should have a call of cin to receive user input, with afterward **makeGuess** 
 
-The variable outside the class is the int _MAX\_GUESS\_NUM_, which tracks the number of guesses allowed to the user, and is where 6 is currently stored. 
+If additional features of the Mathler file is desired to be accessed, Mathler has three helper methods and one constant helper variable, while the Mathler class has a constructor, eight public methods, and five private variables. The constant helper method, _MAX\_GUESS\_NUM_, defines the maximum amount of guesses for a Mathler object and will not allow more guesses once this value is reached. The helper methods act as follows: **isValidEquation** takes in a string pointer, checks for only valid characters, is of valid length, and has a operator not as the first or last character, and returns a bool based on the string passing all checks or not; **evaluateEquation** takes in a string pointer, checks the equation is valid, and if so, it does the operation, and then some int value is returned; and **digitCount** takes in an int pointer and calculates its number of digits that is returned as an int.
+
+
 
 - Will continue shortly
