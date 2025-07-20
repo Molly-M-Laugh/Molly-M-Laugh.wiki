@@ -26,6 +26,10 @@ Due to the restrictions of the course (ENGR:2730), code is allowed to be uploade
 
 ## User Documentation
 
-To implement the Mathler class, main.cpp should have #include "Mathler.h" and the program folder should contain both Mathler.h and .cpp files. Namespace std is used. The .h file contains the declarations, while the .cpp file contains the Mathler class implementation. The variable and methods declared outside the class are an int _MAX\_GUESS\_NUM_, and **isValidEquation** and **evaluateEquation** take in a string pointer to return a bool and int respectively (in order to evaluate equation validity and if so, its calculation), while **digitCount** takes in an int pointer to return the number of digits of the number passed in.
+The Mathler class represents a simplified version of the game, Mathler, that contains the methods and variables needed to run the game in another class or main.cpp. This version of Mathler gives the user 6 tries to guess the equation, which should be a string of five characters (with no spaces) containing only 0-9, +, -, *, and / that form a valid equation. This means a number must begin and end the string, though 00-09 are not valid in this implementation. After each guess, previous guesses will appear, along with a ! if the character was in the correct spot, @ if the character is in the incorrect spot, and . if the character is incorrect/doesn't appear in the equation.
+
+To implement the Mathler class, main.cpp should have #include "Mathler.h" and the program folder should contain both Mathler.h and .cpp files. Namespace std is used. The .h file contains the declarations, while the .cpp file contains the Mathler class implementation. To start a game, declare a Mathler object and call **setSecretEqu** with a valid equation string. ...
+
+The variable outside the class is the int _MAX\_GUESS\_NUM_, which tracks the number of guesses allowed to the user, and is where 6 is currently stored. 
 
 - Will continue shortly
