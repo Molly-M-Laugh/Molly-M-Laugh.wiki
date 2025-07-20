@@ -18,8 +18,14 @@ Finally, there are some optional implementations to the Mathler class if so desi
 
 ## Developer Documentation
 
+-Will add shortly
+
 ## CodeDocs, Source Code
 
 Due to the restrictions of the course (ENGR:2730), code is allowed to be uploaded to GitHub, but must be a private repository. Thus, both code documents and source code are unable to be provided in this public repository.
 
 ## User Documentation
+
+To implement the Mathler class, main.cpp should have #include "Mathler.h" and the program folder should contain both Mathler.h and .cpp files. Namespace std is used. The .h file contains the declarations, while the .cpp file contains the Mathler class implementation. The variable and methods declared outside the class are an int _MAX\_GUESS\_NUM_, and **isValidEquation** and **evaluateEquation** take in a string pointer to return a bool and int respectively (in order to evaluate equation validity and if so, its calculation), while **digitCount** takes in an int pointer to return the number of digits of the number passed in.
+
+- Will continue shortly
