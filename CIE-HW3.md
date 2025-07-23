@@ -18,7 +18,7 @@ Finally, there are some optional implementations to the Mathler class if so desi
 
 ## Developer Documentation
 
-For specifics of the class, the variable outside the class is the int _MAX\_GUESS\_NUM_, which tracks the number of guesses allowed to the user, and is where 6 is currently stored and should match any **getGuessNum** check for the end of the game. 
+The Mathler class files have three helper methods and one constant helper variable, while the Mathler class itself has a constructor, eight public methods, and five private variables. The constant helper method, _MAX\_GUESS\_NUM_, defines the maximum amount of guesses for a Mathler object and will not allow more guesses once this value is reached. The helper methods act as follows: **isValidEquation** takes in a string pointer, checks for only valid characters, is of valid length, and has a operator not as the first or last character, and returns a bool based on the string passing all checks or not; **evaluateEquation** takes in a string pointer, checks the equation is valid, and if so, it does the operation, and then some int value is returned; and **digitCount** takes in an int pointer and calculates its number of digits that is returned as an int.
 
 -Will add shortly
 
@@ -32,8 +32,4 @@ The Mathler class represents a simplified version of the game, Mathler, that con
 
 To implement the Mathler class, main.cpp should have #include "Mathler.h" and the program folder should contain both Mathler.h and .cpp files. Namespace std is used. The .h file contains the declarations, while the .cpp file contains the Mathler class implementation. To start a game, declare a Mathler object and either continue (as a random equation is automatically generated on object creation), or call **setSecretEqu** with a valid equation string that someone has to input. Then have a while loop that checks for the Mathler object has reached the max numbers of guesses and the equation hasn't been found. This should consist of **getGuessNum** being checked for while it is not 6, with guesses counting from 0, and **getSecretEqu** being compared to an input string. The while loop should have a call of cin to receive user input, with afterward **makeGuess** 
 
-If additional features of the Mathler file is desired to be accessed, Mathler has three helper methods and one constant helper variable, while the Mathler class has a constructor, eight public methods, and five private variables. The constant helper method, _MAX\_GUESS\_NUM_, defines the maximum amount of guesses for a Mathler object and will not allow more guesses once this value is reached. The helper methods act as follows: **isValidEquation** takes in a string pointer, checks for only valid characters, is of valid length, and has a operator not as the first or last character, and returns a bool based on the string passing all checks or not; **evaluateEquation** takes in a string pointer, checks the equation is valid, and if so, it does the operation, and then some int value is returned; and **digitCount** takes in an int pointer and calculates its number of digits that is returned as an int.
-
-
-
-- Will continue shortly
+For additional information on the Mathler class for further implementation and specialization, while keeping in line with the privacy restrictions of this assignment, see Developer Documentation for a description of the class.
