@@ -59,3 +59,7 @@ As of July 1st, first making a catalog of class projects, before moving to page 
 [Data Analysis Project](), a Collection of Functions for Seaborns Data Analysis and an Introduction to ML Decision Tree Implementation
 
 ## Personal or Outside-of-Class Projects
+
+** Interactive Spanish Geography Game**, __Java__, Developing
+
+- Need access to laptop, will list shortly
