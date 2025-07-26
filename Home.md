@@ -6,7 +6,7 @@ As of July 1st, first making a catalog of class projects, before moving to page 
 
 ## Classwork:
 
-**Computers in Engineering**, __C++__, Spring 2023
+**Computers in Engineering**, _C++_, Spring 2023
 
 [HW1](https://github.com/Molly-M-Laugh/Molly-M-Laugh/wiki/CIE-HW1), C++ Basic Concept Refresh, via Reading and Plotting a 2-row Data File
 
@@ -24,15 +24,15 @@ As of July 1st, first making a catalog of class projects, before moving to page 
 
 [HW8](https://github.com/Molly-M-Laugh/Molly-M-Laugh/wiki/CIE-HW8), Cummination of Previous HW Topics and New Structural Topics, via Doubly-Linked List Node Class
 
-**Bio-imaging and Bioinformatics**, __Python__, Spring 2024
+**Bio-imaging and Bioinformatics**, _Python_, Spring 2024
 
 - Need access to laptop, will list shortly
 
-**Introduction to Software Design**, __Java__, Fall 2024
+**Introduction to Software Design**, _Java_, Fall 2024
 
 - Need access to laptop, will list shortly
 
-**Embedded Systems**, __Assembly Language, C__, Spring 2025
+**Embedded Systems**, _Assembly Language, C_, Spring 2025
 
 [Lab1](), Introduction to Assembly Language via a Blinking nop-Based Timing Program
 
@@ -46,7 +46,7 @@ As of July 1st, first making a catalog of class projects, before moving to page 
 
 [Final Project](), Group Chosen Lab Assignment, Causing of a Group-Made Caterpillar Robot to Move
 
-**Computer Architecture**, __Verilog__, Spring 2025
+**Computer Architecture**, _Verilog_, Spring 2025
 
 [Part1](), Implementation of Interior Computer Architecture
 
@@ -54,7 +54,7 @@ As of July 1st, first making a catalog of class projects, before moving to page 
 
 [Part3](), Adding of Further Memory Modules to Part 2
 
-**Contemporary Topics in Electrical and Computer Engineering**, __Python__, Spring 2025
+**Contemporary Topics in Electrical and Computer Engineering**, _Python_, Spring 2025
 
 [Data Analysis Project](), a Collection of Functions for Seaborns Data Analysis and an Introduction to ML Decision Tree Implementation
 
