@@ -60,6 +60,6 @@ As of July 1st, first making a catalog of class projects, before moving to page 
 
 ## Personal or Outside-of-Class Projects
 
-** Interactive Spanish Geography Game**, __Java__, Developing
+**Interactive Spanish Geography Game**, _Java_, Developing
 
 - Need access to laptop, will list shortly
