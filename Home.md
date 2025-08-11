@@ -14,7 +14,7 @@ As of July 1st, first making a catalog of class projects, before moving to page 
 
 [HW3](https://github.com/Molly-M-Laugh/Molly-M-Laugh/wiki/CIE-HW3), Introduction to .h and .cpp Files, via a Simplified Mathler Class
 
-[HW4](), Introduction to Keyboard Inputs and Setup for HW5 via xy-Coordinate Initiation with Namespace sf and SFML
+[HW4](https://github.com/Molly-M-Laugh/Molly-M-Laugh/wiki/CIE-HW4), Introduction to Keyboard Inputs and Setup for HW5 via xy-Coordinate Initiation with Namespace sf and SFML
 
 [HW5](), Basics of SFML Library via Building on a Simplified Doodle Jump C++ Template
 
