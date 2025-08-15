@@ -18,7 +18,7 @@ As of July 1st, first making a catalog of class projects, before moving to page 
 
 [HW5](https://github.com/Molly-M-Laugh/Molly-M-Laugh/wiki/CIE-HW5), Basics of SFML Library via Building on a Simplified Doodle Jump C++ Template
 
-[HW6](), Introducton to Pointers, Constructors, Copy Constructors, and Destructors via .h and .cpp Class Hierarchy
+[HW6](https://github.com/Molly-M-Laugh/Molly-M-Laugh/wiki/CIE-HW6), Introducton to Pointers, Constructors, Copy Constructors, and Destructors via .h and .cpp Class Hierarchy
 
 [HW7](), SFML with Pointers to Cause Appropraiate Class Actions, via building on a Simplified Asteroids Template
 
