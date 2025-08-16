@@ -20,7 +20,7 @@ As of July 1st, first making a catalog of class projects, before moving to page 
 
 [HW6](https://github.com/Molly-M-Laugh/Molly-M-Laugh/wiki/CIE-HW6), Introducton to Pointers, Constructors, Copy Constructors, and Destructors via .h and .cpp Class Hierarchy
 
-[HW7](), SFML with Pointers to Cause Appropraiate Class Actions, via building on a Simplified Asteroids Template
+[HW7](https://github.com/Molly-M-Laugh/Molly-M-Laugh/wiki/CIE-HW7), SFML with Pointers to Cause Appropraiate Class Actions, via building on a Simplified Asteroids Template
 
 [HW8](https://github.com/Molly-M-Laugh/Molly-M-Laugh/wiki/CIE-HW8), Cummination of Previous HW Topics and New Structural Topics, via Doubly-Linked List Node Class
 
