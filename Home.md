@@ -34,7 +34,7 @@ As of July 1st, first making a catalog of class projects, before moving to page 
 
 **Embedded Systems**, _Assembly Language, C_, Spring 2025
 
-[Lab1](), Introduction to Assembly Language via a Blinking nop-Based Timing Program
+[Lab1](https://github.com/Molly-M-Laugh/Molly-M-Laugh/wiki/Embedded-Systems-Lab-1), Introduction to Assembly Language via a Blinking nop-Based Timing Program
 
 [Lab2](), Introduction to Asynchronous Input via a Push Button Time-Based, 8-Digit Display Hexadecimal Incrementer/Decrementer
 
