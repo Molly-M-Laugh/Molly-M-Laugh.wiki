@@ -36,7 +36,7 @@ As of July 1st, first making a catalog of class projects, before moving to page 
 
 [Lab1](https://github.com/Molly-M-Laugh/Molly-M-Laugh/wiki/Embedded-Systems-Lab-1), Introduction to Assembly Language via a Blinking nop-Based Timing Program
 
-[Lab2](), Introduction to Asynchronous Input via a Push Button Time-Based, 8-Digit Display Hexadecimal Incrementer/Decrementer
+[Lab2](https://github.com/Molly-M-Laugh/Molly-M-Laugh/wiki/Embedded-Systems-Lab-2), Introduction to Asynchronous Input via a Push Button Time-Based, 8-Digit Display Hexadecimal Incrementer/Decrementer
 
 [Lab3](), Introduction to Interrupts by Adding an Rotary Pulse Generator (RPG) to Lab2 Setup
 
