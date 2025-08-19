@@ -1,4 +1,4 @@
-# Embedded Systems Lab 1 Overview
+# Embedded Systems Lab 2 Overview
 
 [Home](https://github.com/Molly-M-Laugh/Molly-M-Laugh/wiki)
 
