@@ -4,7 +4,7 @@
 
 ## Problem Statement
 
-This project is an introduction to how labs for this class and coding with assembly language will function. With materials provided in a REXQualis Starter Kit for R3 Project, create a program for the Arduino UNO that, with a 16 GGhz frequency, causes an LED to be on for a given amount of time, and be off for the same amount of time, while only using nop and rjmp statements to control the delays.
+This project is an introduction to how labs for this class and coding with assembly language will function. With materials provided in a REXQualis Starter Kit for R3 Project, create a program for the Arduino UNO that, with a 16 MGhz frequency, causes an LED to be on for a given amount of time, and be off for the same amount of time, while only using nop and rjmp statements to control the delays.
 
 ## Developer Documentation
 
