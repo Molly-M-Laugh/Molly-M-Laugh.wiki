@@ -38,7 +38,7 @@ As of July 1st, first making a catalog of class projects, before moving to page 
 
 [Lab2](https://github.com/Molly-M-Laugh/Molly-M-Laugh/wiki/Embedded-Systems-Lab-2), Introduction to Asynchronous Input via a Push Button Time-Based, 8-Digit Display Hexadecimal Incrementer/Decrementer
 
-[Lab3](), Introduction to Interrupts by Adding an Rotary Pulse Generator (RPG) to Lab2 Setup
+[Lab3](https://github.com/Molly-M-Laugh/Molly-M-Laugh/wiki/Embedded-Systems-Lab-3), Introduction to Interrupts by Adding an Rotary Pulse Generator (RPG) to Lab2 Setup
 
 [Lab4](), Introduction to PWM by Adding a Fan and Changing 8-Digit Display to an LCD 
 
