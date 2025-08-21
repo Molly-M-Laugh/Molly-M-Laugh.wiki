@@ -4,7 +4,7 @@
 
 ## Problem Statement
 
-From provided template files and schematics of a simplified computation system, use Verilog (by oneself or with a partner), to make a finite state machine to implement some simple computational commands (add, subtract, or, and, etc.), similar how it is implemented in a real computer. The included files include a completion file, a testbench file, and files for the alu, control module, a mux, a register file and a status register. Changes for this part only occur in the control file, where after some seconds to initialize conditions throughout the whole system, changes should be made to raise or lower control variables to other modules, in order to ensure command execution in parts of the ideal command pipeline (fetch, decode, compute, memory, and write).
+From provided template files and schematics of a simplified computation system, use Verilog (by oneself or with a partner), to make a finite state machine to implement some simple computational commands (add, subtract, or, and, etc.), similar how it is implemented in a real computer. The included files include a completion file, a testbench file, and files for the alu, control module, a mux, a register file and a status register. Changes for this part only occur in the control and compilation file, where after some seconds to initialize conditions throughout the whole system, changes should be made to raise or lower control variables to other modules and modules should be connected, in order to ensure command execution in parts of the ideal command pipeline (fetch, decode, compute, memory, and write).
 
 ## Developer and User Documentation
 
