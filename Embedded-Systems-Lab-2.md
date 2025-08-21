@@ -4,7 +4,7 @@
 
 ## Problem Statement
 
-This project is an introduction to how assembly landguages if/else-like statements of equalities and branch statements work. With materials provided in a REXQualis Starter Kit for R3 Project, create a program for the Arduino UNO that, with the kit's push button and seven-digit LED display, allows the user to use the push button and cycle through hexadecimal digits. The button should have two modes, increment and decrement (signed by the LED display dot being unlit or lit), which is switched between when the button is pressed for 1-2 seconds. The present increment/decrement state will move to the next hexadecimal digit when the button is pressed for less than 1 second, and the setup will reset to zero in increment mode if the button is pressed for more than 2 seconds. The hexadecimal digits should wrap around from 15 (F) to 0 and 0 to 15 (F).
+This project is an introduction to how assembly landguages if/else-like statements of equalities and branch statements work. With materials provided in a REXQualis Starter Kit for R3 Project, create a program for the Arduino UNO with a partner that, with the kit's push button and seven-digit LED display, allows the user to use the push button and cycle through hexadecimal digits. The button should have two modes, increment and decrement (signed by the LED display dot being unlit or lit), which is switched between when the button is pressed for 1-2 seconds. The present increment/decrement state will move to the next hexadecimal digit when the button is pressed for less than 1 second, and the setup will reset to zero in increment mode if the button is pressed for more than 2 seconds. The hexadecimal digits should wrap around from 15 (F) to 0 and 0 to 15 (F).
 
 ## Developer Documentation
 
