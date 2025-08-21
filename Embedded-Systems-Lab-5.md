@@ -4,7 +4,7 @@
 
 ## Problem Statement
 
-This lab serves as an introduction to using C, analog-to-digital conversion (ADC) and digital-to-analog conversion (DAC). With materials provided in a REXQualis Starter Kit for R3 Project, create a program for the Arduino UNO that, with a MAX518 IC, a sub-circuit with resistors, and Arduino communication window, allows for the entering and recieving of values of three commands that provides a sampling of voltage. The communication system to use is RS232 with 9600 baud rate and 8N1 formatting. For the commands: 'G' and 'M,n,dt' should generate a ADC input voltage reading, with 'G' having one instantly, and 'M' having 'n' samples with 'dt' second delays; while 'S,c,v' generates a DAC 'v' approximation of MAX518 channel 'c'.
+This lab serves as an introduction to using C, analog-to-digital conversion (ADC) and digital-to-analog conversion (DAC). With materials provided in a REXQualis Starter Kit for R3 Project, create a program for the Arduino UNO with a partner that, with a MAX518 IC, a sub-circuit with resistors, and Arduino communication window, allows for the entering and recieving of values of three commands that provides a sampling of voltage. The communication system to use is RS232 with 9600 baud rate and 8N1 formatting. For the commands: 'G' and 'M,n,dt' should generate a ADC input voltage reading, with 'G' having one instantly, and 'M' having 'n' samples with 'dt' second delays; while 'S,c,v' generates a DAC 'v' approximation of MAX518 channel 'c'.
 
 ## Developer Documentation
 
