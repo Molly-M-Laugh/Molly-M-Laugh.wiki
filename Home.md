@@ -52,7 +52,7 @@ As of July 1st, first making a catalog of class projects, before moving to page 
 
 [Part2](https://github.com/Molly-M-Laugh/Molly-M-Laugh/wiki/Computer-Architecture-Project-Part-2), Adding of Memory Storage to Part 1
 
-[Part3](), Adding of Further Memory Modules to Part 2
+[Part3](https://github.com/Molly-M-Laugh/Molly-M-Laugh/wiki/Computer-Architecture-Project-Part-3), Adding of Further Memory Modules to Part 2
 
 **Contemporary Topics in Electrical and Computer Engineering**, _Python_, Spring 2025
 
