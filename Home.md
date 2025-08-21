@@ -44,7 +44,7 @@ As of July 1st, first making a catalog of class projects, before moving to page 
 
 [Lab5](https://github.com/Molly-M-Laugh/Molly-M-Laugh/wiki/Embedded-Systems-Lab-5), Introduction to C and Digital Communication via Analog-to-Digital and Digital-to-Analog Conversions
 
-[Final Project](), Group Chosen Lab Assignment, Causing of a Group-Made Caterpillar Robot to Move
+[Final Project](https://github.com/Molly-M-Laugh/Molly-M-Laugh/wiki/Embedded-Systems-Final-Project), Group Chosen Lab Assignment, Causing of a Group-Made Caterpillar Robot to Move
 
 **Computer Architecture**, _Verilog_, Spring 2025
 
