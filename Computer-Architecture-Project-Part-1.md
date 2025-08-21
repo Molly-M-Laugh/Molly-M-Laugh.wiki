@@ -10,7 +10,7 @@ From provided template files and schematics of a simplified computation system, 
 
 Due to the restrictions on the description of the Verilog files, developer and user documentation sections have been combined. This project was done with a partner.
 
-Once all the files are obtained and initialized in a Verily-compatible compiler, running the compiler file will cause the system to simulate a simplified, ideal computer architecture system executing simple functions like simple calculations, nop, shifts, and simple logical operations from the testbench file. Changes to the control file were done to cause these commands to execute properly according to the provided trigger conditions and control variables we were allowed to manipulate.
+Once all the files are obtained and initialized in a Verily-compatible compiler, running the compiler file will cause the system to simulate a simplified, ideal computer architecture system executing simple functions like simple calculations, nop, shifts, and simple logical operations from the testbench file. Changes to the control file were done to cause these commands to execute properly according to the provided trigger conditions and control variables we were allowed to manipulate. Meanwhile, changes to the compilation file were done to allow for changes in one module's output variables to cascade as inputs to their proper modules.
 
 ## CodeDocs, Source Code
 
