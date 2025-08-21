@@ -40,7 +40,7 @@ As of July 1st, first making a catalog of class projects, before moving to page 
 
 [Lab3](https://github.com/Molly-M-Laugh/Molly-M-Laugh/wiki/Embedded-Systems-Lab-3), Introduction to Interrupts by Adding an Rotary Pulse Generator (RPG) to Lab2 Setup
 
-[Lab4](), Introduction to PWM by Adding a Fan and Changing 8-Digit Display to an LCD 
+[Lab4](https://github.com/Molly-M-Laugh/Molly-M-Laugh/wiki/Embedded-Systems-Lab-4), Introduction to PWM by Adding a Fan and Changing 8-Digit Display to an LCD 
 
 [Lab5](), Introduction to C and Digital Communication via Analog-to-Digital and Digital-to-Analog Conversions
 
