@@ -48,7 +48,7 @@ As of July 1st, first making a catalog of class projects, before moving to page 
 
 **Computer Architecture**, _Verilog_, Spring 2025
 
-[Part1](), Implementation of Interior Computer Architecture
+[Part1](https://github.com/Molly-M-Laugh/Molly-M-Laugh/wiki/Computer-Architecture-Project-Part-1), Implementation of Interior Computer Architecture
 
 [Part2](), Adding of Memory Storage to Part 1
 
