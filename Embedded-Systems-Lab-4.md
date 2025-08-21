@@ -4,7 +4,7 @@
 
 ## Problem Statement
 
-This project is an introduction to how pulse width modulation (PWM) and duty cycles (DC), interrupts, and multi-character LCD displays function. With materials provided in a REXQualis Starter Kit for R3 Project, create a program for the Arduino UNO that, with a 16 MGhz frequency, causes a fan to change in speed with the rotation of a rotary pulse generator (RPG) when the system is in an on state. On and off states are toggled by a push button input. The LCD should either display the DC value and the current state being on, or a DC of 0 and the current state being off. The DC values should change by 1% except for the on state when the DC would become 0% or 100% (0.5% change rather here).
+This project is an introduction to how pulse width modulation (PWM) and duty cycles (DC), interrupts, and multi-character LCD displays function. With materials provided in a REXQualis Starter Kit for R3 Project, create a program for the Arduino UNO with a partner that, with a 16 MGhz frequency, causes a fan to change in speed with the rotation of a rotary pulse generator (RPG) when the system is in an on state. On and off states are toggled by a push button input. The LCD should either display the DC value and the current state being on, or a DC of 0 and the current state being off. The DC values should change by 1% except for the on state when the DC would become 0% or 100% (0.5% change rather here).
 
 ## Developer Documentation
 
