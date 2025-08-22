@@ -56,7 +56,7 @@ As of July 1st, first making a catalog of class projects, before moving to page 
 
 **Contemporary Topics in Electrical and Computer Engineering**, _Python_, Spring 2025
 
-[Data Analysis Project](), a Collection of Functions for Seaborns Data Analysis and an Introduction to ML Decision Tree Implementation
+[Data Analysis Project](https://github.com/Molly-M-Laugh/Molly-M-Laugh/wiki/CT-Data-Analysis-Project), a Collection of Functions for Seaborns Data Analysis and an Introduction to ML Decision Tree Implementation
 
 ## Personal or Outside-of-Class Projects
 
