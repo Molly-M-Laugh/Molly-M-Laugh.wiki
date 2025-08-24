@@ -30,7 +30,7 @@ As of July 1st, 2025, I have been updating this page with projects I can access 
 
 - Need access to laptop, will list shortly
 
-
+<br/>
 
 **Introduction to Software Design**, _Java_, Fall 2024
 
@@ -52,7 +52,7 @@ As of July 1st, 2025, I have been updating this page with projects I can access 
 
 [Final Project](https://github.com/Molly-M-Laugh/Molly-M-Laugh/wiki/Embedded-Systems-Final-Project), Group Chosen Lab Assignment, Causing of a Group-Made Caterpillar Robot to Move
 
-
+<br/>
 
 **Computer Architecture**, _Verilog_, Spring 2025
 
@@ -62,17 +62,19 @@ As of July 1st, 2025, I have been updating this page with projects I can access 
 
 [Part3](https://github.com/Molly-M-Laugh/Molly-M-Laugh/wiki/Computer-Architecture-Project-Part-3), Adding of Further Memory Modules to Part 2
 
-
+<br/>
 
 **Contemporary Topics in Electrical and Computer Engineering**, _Python_, Spring 2025
 
 [Data Analysis Project](https://github.com/Molly-M-Laugh/Molly-M-Laugh/wiki/CT-Data-Analysis-Project), a Collection of Functions for Seaborns Data Analysis and an Introduction to ML Decision Tree Implementation
 
-
+<br/>
 
 **Machine Learning**, _Python_, Fall 2025
 
 - This class forbids any description of the separate homework material online, even in the barest prompting. But the course covers regression and classification with linear and nonlinear models, and an introduction to neural networks.
+
+<br/>
 
 ## Personal or Outside-of-Class Projects
 
@@ -80,7 +82,7 @@ As of July 1st, 2025, I have been updating this page with projects I can access 
 
 - Need access to laptop, will list shortly
 
-
+<br/>
 
 **Break Through Tech AI Program, Machine Learning Foundations**, _Python_, Summer 2025
 
