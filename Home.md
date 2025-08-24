@@ -1,6 +1,6 @@
-Welcome to my wiki page, where you'll find a catalog of all my past and current projects! Due to some course restrictions on code, that they either not be uploaded or be kept private, descriptions of the assignment implementations will be added, but without code. The week of the 4th, I will be updating this page with these project descriptions.
+Welcome to my wiki page, where you'll find a catalog of all my past and current projects! Due to some course restrictions on code, that they either not be uploaded or be kept private, descriptions of the assignment implementations will be added, but without code. 
 
-As of July 1st, first making a catalog of class projects, before moving to page creation. Then, will catalog personal or non-class projects, and add their pages.
+As of July 1st, 2025, I have been updating this page with projects I can access according to any restrictions (as have been waiting for a laptop fix for certain projects due to that device having my compiler applications). As of the end of August 2025, I will also be working on adding page translations for the other languages I know.
 
 # Projects
 
@@ -58,8 +58,30 @@ As of July 1st, first making a catalog of class projects, before moving to page 
 
 [Data Analysis Project](https://github.com/Molly-M-Laugh/Molly-M-Laugh/wiki/CT-Data-Analysis-Project), a Collection of Functions for Seaborns Data Analysis and an Introduction to ML Decision Tree Implementation
 
+**Machine Learning**, _Python_, Fall 2025
+
+- This class forbids any description of the separate homework material online, even in the barest prompting. But the course covers regression and classification with linear and nonlinear models, and an introduction to neural networks.
+
 ## Personal or Outside-of-Class Projects
 
 **Interactive Spanish Geography Game**, _Java_, Developing
 
 - Need access to laptop, will list shortly
+
+**Break Through Tech AI Program, Machine Learning Foundations**, _Python_, Summer 2025
+
+[Lab 1]() An introduction to key Python packages for machine learning, such as NumPy, Pandas, and Matplotlib, for analysis and visualization.
+
+[Lab 2]() An introduction to feature engineering concepts, one hot encoding for non-continuous features, dealing with missing values and outliers (winsorization, deletion, etc.), and identifying correlations.
+
+[Lab 3]() A review of data preparation and an introduction to using train_test_split to train decision tree and k-nearest neighbor models and evaluating the models' results.
+
+[Lab 4]() A comparison of a handmade logistic regression model with added labels versus the sci-kit learn implementation.
+
+[Lab 5]() A comparison of varying hyperparameters with the sci-kit learn logisitic regression model via GridSearchCV, precision-recall curve/ROC, and AUC, and saving the model to a PKL file.
+
+[Lab 6]() A comparison of random forest and gradient boosted decision tree models (with changes in hyperparameters).
+
+[Lab 7]() An introduction to convolutional neural networks, including involving an optimization and a loss function.
+
+[Lab 8]() An overview of all past topics, where by oneself or in a group, a dataset and model problem is chosen to solve.
