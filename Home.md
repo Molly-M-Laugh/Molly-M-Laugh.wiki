@@ -36,7 +36,7 @@ As of July 1st, 2025, I have been updating this page with projects I can access 
 
 - Need access to laptop, will list shortly
 
-
+<br/>
 
 **Embedded Systems**, _Assembly Language, C_, Spring 2025
 
