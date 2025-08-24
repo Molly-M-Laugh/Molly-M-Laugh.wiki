@@ -24,7 +24,7 @@ As of July 1st, 2025, I have been updating this page with projects I can access 
 
 [HW8](https://github.com/Molly-M-Laugh/Molly-M-Laugh/wiki/CIE-HW8), Cummination of Previous HW Topics and New Structural Topics, via Doubly-Linked List Node Class
 
-
+<br/>
 
 **Bio-imaging and Bioinformatics**, _Python_, Spring 2024
 
