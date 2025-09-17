@@ -10,7 +10,7 @@ Additionally, it is required to test the class. Make sure to create several Frac
 
 ## Developer Documentation and User Documentation
 
-Due to this homework not having a further level of abstraction via a separate class file, in addition to the restrictions in publishing the homework assignment, the user documentation has been combined with the developer documentation for this file. Also due to the publicity restrictions, not all details of the data processing and graphing methodologies are described to great detail past points seen as key by the author.
+Due to this homework not having a further level of abstraction via a separate class file, in addition to the restrictions in publishing the homework assignment, the user documentation has been combined with the developer documentation for this file. 
 
 The Fraction class declaration and implementation, and main function are implemented in main.cpp and use the std namespace. The declaration has all methods and the constructor listed as public, while the two int variables, _numerator_ and _denominator_, are declared private. All required methods with associated inputs, as described in the problem statement, are implemented, with the additions of the optional **multiply** and **divide** methods, and the following methods were declared const, as they should not lead to changes in any underlying variables: **getNumerator**, ** getDenominator**, **toFloat**, and **print**.
 
