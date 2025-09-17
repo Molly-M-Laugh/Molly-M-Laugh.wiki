@@ -1,6 +1,6 @@
 Welcome to my wiki page, where you'll find a catalog of all my past and current projects! Due to some course restrictions on code, that they either not be uploaded or be kept private, descriptions of the assignment implementations will be added, but without code. 
 
-As of July 1st, 2025, I have been updating this page with projects I can access according to any restrictions (as have been waiting for a laptop fix for certain projects due to that device having my compiler applications). As of the end of August 2025, I will also be working on adding page translations for the other languages I know.
+As of July 1st, 2025, I have been updating this page with projects I can access according to any restrictions (as have been waiting for a laptop fix for certain projects due to that device having my compiler applications). As of the end of August 2025, I will also be working on adding page translations for the other languages I know and adding pages for projects that had been delayed due to tech issues.
 
 # Projects
 
@@ -70,9 +70,21 @@ As of July 1st, 2025, I have been updating this page with projects I can access 
 
 <br/>
 
+**Contemporary Topics in Electrical and Computer Engineering**, _IBM Quantum Composer, Amazon AWS Braket portal_, Fall 2025
+
+-This class does not have projects listed at this point, but will see what information I can post later in the semester. Overall, the course covers quantum concepts and quantum computing, without very extensive delving into the physics.
+
+<br/>
+
 **Machine Learning**, _Python_, Fall 2025
 
 - This class forbids any description of the separate homework material online, even in the barest prompting. But the course covers regression and classification with linear and nonlinear models, and an introduction to neural networks.
+
+<br/>
+
+**Software Engineering Languages and Tools**, _Ruby, others_, Fall 2025
+
+- This class requires us to upload our homework materials to GitHub, but privately, and information is not allowed to be shared. However, the focus of this course to learning how to learn languages, with a primary focus on Ruby for Ruby on Rails and teaching concepts of Software as a Service (SaaS).
 
 <br/>
 
