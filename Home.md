@@ -92,7 +92,7 @@ As of July 1st, 2025, I have been updating this page with projects I can access 
 
 **Contemporary Topics in Electrical and Computer Engineering**, _IBM Quantum Composer, Amazon AWS Braket portal_, Fall 2025
 
-- _Overall, the course covers quantum concepts and quantum computing, without very extensive delving into the physics. While coding using the IBM Quantum Compose and Amazon AWS Braket was covered in the course, work done in this regard was only for a midterm or a final, and are not allowed to be provided. Only other such files were either provided by the instructor only for course participants and as such, cannot be provided publicly, or are publicly available, as listed below:_
+- _Overall, the course covers quantum concepts and quantum computing, without very extensive delving into the physics. While coding using the IBM Quantum Compose and Amazon AWS Braket was covered in the course, work done in this regard was only for a midterm or a final, and are not allowed to be provided. Only other such files were either provided by the instructor only for course participants and as such, cannot be provided publicly, or are publicly available, as listed below._
 
 - [IBM Quantum Composer](https://quantum.cloud.ibm.com/docs/en/guides/composer)
 
