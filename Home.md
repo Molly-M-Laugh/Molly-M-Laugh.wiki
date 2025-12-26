@@ -92,7 +92,7 @@ As of July 1st, 2025, I have been updating this page with projects I can access 
 
 **Contemporary Topics in Electrical and Computer Engineering**, _IBM Quantum Composer, Amazon AWS Braket portal_, Fall 2025
 
-- Overall, the course covers quantum concepts and quantum computing, without very extensive delving into the physics. While coding using the IBM Quantum Compose and Amazon AWS Braket was covered in the course, work done in this regard was only for a midterm or a final, and are not allowed to be provided. Only other such files were either provided by the instructor only for course participants and as such, cannot be provided publicly, or are publicly available, as listed below:
+- _Overall, the course covers quantum concepts and quantum computing, without very extensive delving into the physics. While coding using the IBM Quantum Compose and Amazon AWS Braket was covered in the course, work done in this regard was only for a midterm or a final, and are not allowed to be provided. Only other such files were either provided by the instructor only for course participants and as such, cannot be provided publicly, or are publicly available, as listed below:_
 
 - [IBM Quantum Composer](https://quantum.cloud.ibm.com/docs/en/guides/composer)
 
@@ -102,37 +102,37 @@ As of July 1st, 2025, I have been updating this page with projects I can access 
 
 **Machine Learning**, _Python_, Fall 2025
 
-- This class forbids any description of the separate homework material online, even in the barest prompting. But the course covers regression and classification with linear and nonlinear models, and an introduction to neural networks, with focus from the theoretical side.
+- _This class forbids any description of the separate homework material online, even in the barest prompting. But the course covers regression and classification with linear and nonlinear models, and an introduction to neural networks, with focus from the theoretical side._
 
 <br/>
 
 **Software Engineering Languages and Tools**, _Ruby, others_, Fall 2025
 
-- This class requires us to upload our homework materials to GitHub, but privately, and information is not allowed to be shared. However, the focus of this course to learning how to learn languages, with a primary focus on Ruby for Ruby on Rails and teaching concepts of Software as a Service (SaaS), with live app deployment to Heroku.
+- _This class requires us to upload our homework materials to GitHub, but privately, and information is not allowed to be shared. However, the focus of this course to learning how to learn languages, with a primary focus on Ruby for Ruby on Rails and teaching concepts of Software as a Service (SaaS), with live app deployment to Heroku._
 
 <br/>
 
 **Software Security**, _TBD_, Spring 2026
 
-- This class will cover including basic security in software applications, additional disclosures and languages we'd be using are TBD.
+- _This class will cover including basic security in software applications, additional disclosures and languages we'd be using are TBD._
 
 <br/> 
 
 **Software Engineering Project**, _TBD_, Spring 2026
 
-- This class will cover team development of software applications, additional disclosures and languages we'd be using are TBD. However, this course is designed to build on the class **Software Engineering Languages and Tools**.
+- _This class will cover team development of software applications, additional disclosures and languages we'd be using are TBD. However, this course is designed to build on the class **Software Engineering Languages and Tools**._
 
 <br/>
 
 **Internet of Things**, _TBD_, Spring 2026
 
-- This class will cover the development of internet of things (IoT) devices, additional disclosures and languages we'd be using are TBD.
+- _This class will cover the development of internet of things (IoT) devices, additional disclosures and languages we'd be using are TBD._
 
 <br/>
 
 **Electrical and Computer Engineering Senior Design**, _TBD_, Fall 2025 & Spring 2026
 
-- This class involves a final project of a team of 3-4 electrical engineering seniors. My team is a team of four, and details will be released closer to April/May 2026, but my roles are textile/fabric and software oriented.
+- _This class involves a final project of a team of 3-4 electrical engineering seniors. My team is a team of four, and details will be released closer to April/May 2026, but my roles are textile/fabric and software oriented._
 
 <br/>
 
@@ -140,7 +140,7 @@ As of July 1st, 2025, I have been updating this page with projects I can access 
 
 **Interactive Spanish Geography Game**, _Java_, Planning
 
-- From additional experience gained, changing of technological devices to use, and as I finish my last senior year, currently planning the scope of this project and its time allotment.
+- _From additional experience gained, changing of technological devices to use, and as I finish my last senior year, currently planning the scope of this project and its time allotment._
 
 <br/>
 
