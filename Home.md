@@ -28,33 +28,33 @@ As of July 1st, 2025, I have been updating this page with projects I can access 
 
 **Bio-imaging and Bioinformatics**, _Python, MatLab_, Spring 2024
 
-_Not all assignments or parts of assignments of this course required coding, only such assignments are listed broadly here._
+- _Not all assignments or parts of assignments of this course required coding, only such assignments are listed broadly here._
 
-- [Bioinformatics, Lab1]() An intro to using Python for the course in Pycharm, practice with strings, lists, and sorting in Python
+[Bioinformatics, Lab1]() An intro to using Python for the course in Pycharm, practice with strings, lists, and sorting in Python
 
-- [Bioinformatics, HW1]() A practice in receiving and output of strings, matching strings like in a DNA sequence, in Python
+[Bioinformatics, HW1]() A practice in receiving and output of strings, matching strings like in a DNA sequence, in Python
 
-- [Bioinformatics, Hw2]() Additional Python sequence matching practice, via the Needleman-Wunsch dynamic programming matrix
+[Bioinformatics, Hw2]() Additional Python sequence matching practice, via the Needleman-Wunsch dynamic programming matrix
 
-- [Bioinformatics, Lab2]() Python exercise in sequence alignment, mainly via biopython
+[Bioinformatics, Lab2]() Python exercise in sequence alignment, mainly via biopython
 
-- [Bioinformatics, HW3]() A more in-depth Python implementation of the full Needleman-Wunsch matrix and its cost B matrix
+[Bioinformatics, HW3]() A more in-depth Python implementation of the full Needleman-Wunsch matrix and its cost B matrix
 
-- [Bioinformatics, HW4]() A more in-depth Python implementation of the full Needleman-Wunsch matrix and its cost D matrix
+[Bioinformatics, HW4]() A more in-depth Python implementation of the full Needleman-Wunsch matrix and its cost D matrix
 
-- [Bioinformatics, Lab 4]() A practice in hashes via encoding DNA string codon sequences as the associated amino acid
+[Bioinformatics, Lab 4]() A practice in hashes via encoding DNA string codon sequences as the associated amino acid
 
-- [Bioimaging, Lab1]() A practice to reintroduce MatLab from what was covered as part of a short freshman year intro course, and the common functions needed for viewing and manipulating images
+[Bioimaging, Lab1]() A practice to reintroduce MatLab from what was covered as part of a short freshman year intro course, and the common functions needed for viewing and manipulating images
 
-- [Bioimaging, Lab2]() A MatLab practice in x-ray attenuation of light intensities
+[Bioimaging, Lab2]() A MatLab practice in x-ray attenuation of light intensities
 
-- [Bioimaging, Lab3]() A MatLab practice in CT forward and back projection
+[Bioimaging, Lab3]() A MatLab practice in CT forward and back projection
 
 <br/>
 
 **Introduction to Software Design**, _Java_, Fall 2024
 
-**Due to the privacy policies of the course, it appears we can talk about assignments in the broadly, but cannot go into depth publicly in order to not aid in cheating by future course participants. Therefore, I will be stating what projects I did, and broad statements of the project prompt and my solution. However, as part of the course, we did have to make in-depth GitLab wiki pages in a similar style to all current project page layouts, which I have been using as the basis of my wiki page design for all pages liked from here.**
+- _Due to the privacy policies of the course, it appears we can talk about assignments in the broadly, but cannot go into depth publicly in order to not aid in cheating by future course participants. Therefore, I will be stating what projects I did, and broad statements of the project prompt and my solution. However, as part of the course, we did have to make in-depth GitLab wiki pages in a similar style to all current project page layouts, which I have been using as the basis of my wiki page design for all pages liked from here._
 
 <br/>
 
