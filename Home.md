@@ -6,23 +6,82 @@ As of July 1st, 2025, I have been updating this page with projects I can access 
 
 ## Classwork:
 
-**Computers in Engineering**, _C++_, Spring 2023
+**Internet of Things**, _TBD_, Spring 2026
 
-[HW1](https://github.com/Molly-M-Laugh/Molly-M-Laugh/wiki/CIE-HW1), C++ Basic Concept Refresh, via Reading and Plotting a 2-row Data File
+- _This class will cover the development of internet of things (IoT) devices, additional disclosures and languages we'd be using are TBD._
 
-[HW2](https://github.com/Molly-M-Laugh/Molly-M-Laugh/wiki/CIE-HW2), Introduction to Class Creation and Print Tests via Simulating Fractions
+<br/>
 
-[HW3](https://github.com/Molly-M-Laugh/Molly-M-Laugh/wiki/CIE-HW3), Introduction to .h and .cpp Files, via a Simplified Mathler Class
+**Software Engineering Project**, _TBD_, Spring 2026
 
-[HW4](https://github.com/Molly-M-Laugh/Molly-M-Laugh/wiki/CIE-HW4), Introduction to Keyboard Inputs and Setup for HW5 via xy-Coordinate Initiation with Namespace sf and SFML
+- _This class will cover team development of software applications, additional disclosures and languages we'd be using are TBD. However, this course is designed to build on the class **Software Engineering Languages and Tools**._
 
-[HW5](https://github.com/Molly-M-Laugh/Molly-M-Laugh/wiki/CIE-HW5), Basics of SFML Library via Building on a Simplified Doodle Jump C++ Template
+<br/>
 
-[HW6](https://github.com/Molly-M-Laugh/Molly-M-Laugh/wiki/CIE-HW6), Introducton to Pointers, Constructors, Copy Constructors, and Destructors via .h and .cpp Class Hierarchy
+**Software Security**, _TBD_, Spring 2026
 
-[HW7](https://github.com/Molly-M-Laugh/Molly-M-Laugh/wiki/CIE-HW7), SFML with Pointers to Cause Appropraiate Class Actions, via building on a Simplified Asteroids Template
+- _This class will cover including basic security in software applications, additional disclosures and languages we'd be using are TBD._
 
-[HW8](https://github.com/Molly-M-Laugh/Molly-M-Laugh/wiki/CIE-HW8), Cummination of Previous HW Topics and New Structural Topics, via Doubly-Linked List Node Class
+<br/> 
+
+
+**Electrical and Computer Engineering Senior Design**, _TBD_, Fall 2025 & Spring 2026
+
+- _This class involves a final project of a team of 3-4 electrical engineering seniors. My team is a team of four, and details will be released closer to April/May 2026, but my roles are textile/fabric and software oriented._
+
+<br/>
+
+**Contemporary Topics in Electrical and Computer Engineering**, _IBM Quantum Composer, Amazon AWS Braket portal_, Fall 2025
+
+- _Overall, the course covers quantum concepts and quantum computing, without very extensive delving into the physics. While coding using the IBM Quantum Compose and Amazon AWS Braket was covered in the course, work done in this regard was only for a midterm or a final, and are not allowed to be provided. Only other such files were either provided by the instructor only for course participants and as such, cannot be provided publicly, or are publicly available, as listed below._
+
+- [IBM Quantum Composer](https://quantum.cloud.ibm.com/docs/en/guides/composer)
+
+- [Amazon AWS Braket](https://aws.amazon.com/braket/)
+
+<br/>
+
+**Machine Learning**, _Python_, Fall 2025
+
+- _This class forbids any description of the separate homework material online, even in the barest prompting. But the course covers regression and classification with linear and nonlinear models, and an introduction to neural networks, with focus from the theoretical side._
+
+<br/>
+
+**Software Engineering Languages and Tools**, _Ruby, others_, Fall 2025
+
+- _This class requires us to upload our homework materials to GitHub, but privately, and information is not allowed to be shared. However, the focus of this course to learning how to learn languages, with a primary focus on Ruby for Ruby on Rails and teaching concepts of Software as a Service (SaaS), with live app deployment to Heroku._
+
+<br/>
+
+**Computer Architecture**, _Verilog_, Spring 2025
+
+[Part1](https://github.com/Molly-M-Laugh/Molly-M-Laugh/wiki/Computer-Architecture-Project-Part-1), Implementation of Interior Computer Architecture
+
+[Part2](https://github.com/Molly-M-Laugh/Molly-M-Laugh/wiki/Computer-Architecture-Project-Part-2), Adding of Memory Storage to Part 1
+
+[Part3](https://github.com/Molly-M-Laugh/Molly-M-Laugh/wiki/Computer-Architecture-Project-Part-3), Adding of Further Memory Modules to Part 2
+
+<br/>
+
+**Contemporary Topics in Electrical and Computer Engineering**, _Python_, Spring 2025
+
+[Data Analysis Project](https://github.com/Molly-M-Laugh/Molly-M-Laugh/wiki/CT-Data-Analysis-Project), a Collection of Functions for Seaborns Data Analysis and an Introduction to ML Decision Tree Implementation
+
+<br/>
+
+**Embedded Systems**, _Assembly Language, C_, Spring 2025
+
+[Lab1](https://github.com/Molly-M-Laugh/Molly-M-Laugh/wiki/Embedded-Systems-Lab-1), Introduction to Assembly Language via a Blinking nop-Based Timing Program
+
+[Lab2](https://github.com/Molly-M-Laugh/Molly-M-Laugh/wiki/Embedded-Systems-Lab-2), Introduction to Asynchronous Input via a Push Button Time-Based, 8-Digit Display Hexadecimal Incrementer/Decrementer
+
+[Lab3](https://github.com/Molly-M-Laugh/Molly-M-Laugh/wiki/Embedded-Systems-Lab-3), Introduction to Interrupts by Adding an Rotary Pulse Generator (RPG) to Lab2 Setup
+
+[Lab4](https://github.com/Molly-M-Laugh/Molly-M-Laugh/wiki/Embedded-Systems-Lab-4), Introduction to PWM by Adding a Fan and Changing 8-Digit Display to an LCD 
+
+[Lab5](https://github.com/Molly-M-Laugh/Molly-M-Laugh/wiki/Embedded-Systems-Lab-5), Introduction to C and Digital Communication via Analog-to-Digital and Digital-to-Analog Conversions
+
+[Final Project](https://github.com/Molly-M-Laugh/Molly-M-Laugh/wiki/Embedded-Systems-Final-Project), Group Chosen Lab Assignment, Causing of a Group-Made Caterpillar Robot to Move
 
 <br/>
 
@@ -58,93 +117,37 @@ As of July 1st, 2025, I have been updating this page with projects I can access 
 
 <br/>
 
-**Embedded Systems**, _Assembly Language, C_, Spring 2025
+**Computers in Engineering**, _C++_, Spring 2023
 
-[Lab1](https://github.com/Molly-M-Laugh/Molly-M-Laugh/wiki/Embedded-Systems-Lab-1), Introduction to Assembly Language via a Blinking nop-Based Timing Program
+[HW1](https://github.com/Molly-M-Laugh/Molly-M-Laugh/wiki/CIE-HW1), C++ Basic Concept Refresh, via Reading and Plotting a 2-row Data File
 
-[Lab2](https://github.com/Molly-M-Laugh/Molly-M-Laugh/wiki/Embedded-Systems-Lab-2), Introduction to Asynchronous Input via a Push Button Time-Based, 8-Digit Display Hexadecimal Incrementer/Decrementer
+[HW2](https://github.com/Molly-M-Laugh/Molly-M-Laugh/wiki/CIE-HW2), Introduction to Class Creation and Print Tests via Simulating Fractions
 
-[Lab3](https://github.com/Molly-M-Laugh/Molly-M-Laugh/wiki/Embedded-Systems-Lab-3), Introduction to Interrupts by Adding an Rotary Pulse Generator (RPG) to Lab2 Setup
+[HW3](https://github.com/Molly-M-Laugh/Molly-M-Laugh/wiki/CIE-HW3), Introduction to .h and .cpp Files, via a Simplified Mathler Class
 
-[Lab4](https://github.com/Molly-M-Laugh/Molly-M-Laugh/wiki/Embedded-Systems-Lab-4), Introduction to PWM by Adding a Fan and Changing 8-Digit Display to an LCD 
+[HW4](https://github.com/Molly-M-Laugh/Molly-M-Laugh/wiki/CIE-HW4), Introduction to Keyboard Inputs and Setup for HW5 via xy-Coordinate Initiation with Namespace sf and SFML
 
-[Lab5](https://github.com/Molly-M-Laugh/Molly-M-Laugh/wiki/Embedded-Systems-Lab-5), Introduction to C and Digital Communication via Analog-to-Digital and Digital-to-Analog Conversions
+[HW5](https://github.com/Molly-M-Laugh/Molly-M-Laugh/wiki/CIE-HW5), Basics of SFML Library via Building on a Simplified Doodle Jump C++ Template
 
-[Final Project](https://github.com/Molly-M-Laugh/Molly-M-Laugh/wiki/Embedded-Systems-Final-Project), Group Chosen Lab Assignment, Causing of a Group-Made Caterpillar Robot to Move
+[HW6](https://github.com/Molly-M-Laugh/Molly-M-Laugh/wiki/CIE-HW6), Introducton to Pointers, Constructors, Copy Constructors, and Destructors via .h and .cpp Class Hierarchy
 
-<br/>
+[HW7](https://github.com/Molly-M-Laugh/Molly-M-Laugh/wiki/CIE-HW7), SFML with Pointers to Cause Appropraiate Class Actions, via building on a Simplified Asteroids Template
 
-**Computer Architecture**, _Verilog_, Spring 2025
-
-[Part1](https://github.com/Molly-M-Laugh/Molly-M-Laugh/wiki/Computer-Architecture-Project-Part-1), Implementation of Interior Computer Architecture
-
-[Part2](https://github.com/Molly-M-Laugh/Molly-M-Laugh/wiki/Computer-Architecture-Project-Part-2), Adding of Memory Storage to Part 1
-
-[Part3](https://github.com/Molly-M-Laugh/Molly-M-Laugh/wiki/Computer-Architecture-Project-Part-3), Adding of Further Memory Modules to Part 2
-
-<br/>
-
-**Contemporary Topics in Electrical and Computer Engineering**, _Python_, Spring 2025
-
-[Data Analysis Project](https://github.com/Molly-M-Laugh/Molly-M-Laugh/wiki/CT-Data-Analysis-Project), a Collection of Functions for Seaborns Data Analysis and an Introduction to ML Decision Tree Implementation
-
-<br/>
-
-**Contemporary Topics in Electrical and Computer Engineering**, _IBM Quantum Composer, Amazon AWS Braket portal_, Fall 2025
-
-- _Overall, the course covers quantum concepts and quantum computing, without very extensive delving into the physics. While coding using the IBM Quantum Compose and Amazon AWS Braket was covered in the course, work done in this regard was only for a midterm or a final, and are not allowed to be provided. Only other such files were either provided by the instructor only for course participants and as such, cannot be provided publicly, or are publicly available, as listed below._
-
-- [IBM Quantum Composer](https://quantum.cloud.ibm.com/docs/en/guides/composer)
-
-- [Amazon AWS Braket](https://aws.amazon.com/braket/)
-
-<br/>
-
-**Machine Learning**, _Python_, Fall 2025
-
-- _This class forbids any description of the separate homework material online, even in the barest prompting. But the course covers regression and classification with linear and nonlinear models, and an introduction to neural networks, with focus from the theoretical side._
-
-<br/>
-
-**Software Engineering Languages and Tools**, _Ruby, others_, Fall 2025
-
-- _This class requires us to upload our homework materials to GitHub, but privately, and information is not allowed to be shared. However, the focus of this course to learning how to learn languages, with a primary focus on Ruby for Ruby on Rails and teaching concepts of Software as a Service (SaaS), with live app deployment to Heroku._
-
-<br/>
-
-**Software Security**, _TBD_, Spring 2026
-
-- _This class will cover including basic security in software applications, additional disclosures and languages we'd be using are TBD._
-
-<br/> 
-
-**Software Engineering Project**, _TBD_, Spring 2026
-
-- _This class will cover team development of software applications, additional disclosures and languages we'd be using are TBD. However, this course is designed to build on the class **Software Engineering Languages and Tools**._
-
-<br/>
-
-**Internet of Things**, _TBD_, Spring 2026
-
-- _This class will cover the development of internet of things (IoT) devices, additional disclosures and languages we'd be using are TBD._
-
-<br/>
-
-**Electrical and Computer Engineering Senior Design**, _TBD_, Fall 2025 & Spring 2026
-
-- _This class involves a final project of a team of 3-4 electrical engineering seniors. My team is a team of four, and details will be released closer to April/May 2026, but my roles are textile/fabric and software oriented._
+[HW8](https://github.com/Molly-M-Laugh/Molly-M-Laugh/wiki/CIE-HW8), Cummination of Previous HW Topics and New Structural Topics, via Doubly-Linked List Node Class
 
 <br/>
 
 ## Personal or Outside-of-Class Projects
 
-**Interactive Spanish Geography Game**, _Java_, Planning
+**Interactive Spanish Geography Game**, _Java_, Planning (Winter/Spring 2026)
 
 - _From additional experience gained, changing of technological devices to use, and as I finish my last senior year, currently planning the scope of this project and its time allotment._
 
 <br/>
 
-**Break Through Tech AI Program, Machine Learning Foundations**, _Python_, Summer 2025
+**Break Through Tech AI Program, Machine Learning Foundations**, _Python_, Summer 2025-Spring 2026
+
+[Fall Project]() A group project to analyze the the responses of a real-world AI chatbot.
 
 [Lab 1]() An introduction to key Python packages for machine learning, such as NumPy, Pandas, and Matplotlib, for analysis and visualization.
 
@@ -161,5 +164,3 @@ As of July 1st, 2025, I have been updating this page with projects I can access 
 [Lab 7]() An introduction to convolutional neural networks, including involving an optimization and a loss function.
 
 [Lab 8]() An overview of all past topics, where by oneself or in a group, a dataset and model problem is chosen to solve.
-
-[Fall Project]() A group project to analyze the the responses of a real-world AI chatbot.
