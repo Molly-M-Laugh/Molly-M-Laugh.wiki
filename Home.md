@@ -1,6 +1,6 @@
 Welcome to my wiki page, where you'll find a catalog of all my past and current projects! Due to some course restrictions on code, that they either not be uploaded or be kept private, descriptions of the assignment implementations will be added, but without code. 
 
-As of July 1st, 2025, I have been updating this page with projects I can access according to any restrictions (as have been waiting for a laptop fix for certain projects due to that device having my compiler applications). As of the end of August 2025, I will also be working on adding page translations for the other languages I know and adding pages for projects that had been delayed due to tech issues.
+As of July 1st, 2025, I have been updating this page with projects I can access according to any restrictions (as have been waiting for a laptop fix for certain projects due to that device having my compiler applications). As of the end of 2025 and beginning of 2026, I will also be working on adding page translations for the other languages I know and adding pages for projects that had been delayed due to tech issues.
 
 # Projects
 
@@ -26,15 +26,35 @@ As of July 1st, 2025, I have been updating this page with projects I can access 
 
 <br/>
 
-**Bio-imaging and Bioinformatics**, _Python_, Spring 2024
+**Bio-imaging and Bioinformatics**, _Python, MatLab_, Spring 2024
 
-- Need access to laptop, will list shortly
+_Not all assignments or parts of assignments of this course required coding, only such assignments are listed broadly here._
+
+- [Bioinformatics, Lab1]() An intro to using Python for the course in Pycharm, practice with strings, lists, and sorting in Python
+
+- [Bioinformatics, HW1]() A practice in receiving and output of strings, matching strings like in a DNA sequence, in Python
+
+- [Bioinformatics, Hw2]() Additional Python sequence matching practice, via the Needleman-Wunsch dynamic programming matrix
+
+- [Bioinformatics, Lab2]() Python exercise in sequence alignment, mainly via biopython
+
+- [Bioinformatics, HW3]() A more in-depth Python implementation of the full Needleman-Wunsch matrix and its cost B matrix
+
+- [Bioinformatics, HW4]() A more in-depth Python implementation of the full Needleman-Wunsch matrix and its cost D matrix
+
+- [Bioinformatics, Lab 4]() A practice in hashes via encoding DNA string codon sequences as the associated amino acid
+
+- [Bioimaging, Lab1]() A practice to reintroduce MatLab from what was covered as part of a short freshman year intro course, and the common functions needed for viewing and manipulating images
+
+- [Bioimaging, Lab2]() A MatLab practice in x-ray attenuation of light intensities
+
+- [Bioimaging, Lab3]() A MatLab practice in CT forward and back projection
 
 <br/>
 
 **Introduction to Software Design**, _Java_, Fall 2024
 
-- Need access to laptop, will list shortly
+**Due to the privacy policies of the course, it appears we can talk about assignments in the broadly, but cannot go into depth publicly in order to not aid in cheating by future course participants. Therefore, I will be stating what projects I did, and broad statements of the project prompt and my solution. However, as part of the course, we did have to make in-depth GitLab wiki pages in a similar style to all current project page layouts, which I have been using as the basis of my wiki page design for all pages liked from here.**
 
 <br/>
 
@@ -72,27 +92,55 @@ As of July 1st, 2025, I have been updating this page with projects I can access 
 
 **Contemporary Topics in Electrical and Computer Engineering**, _IBM Quantum Composer, Amazon AWS Braket portal_, Fall 2025
 
--This class does not have projects listed at this point, but will see what information I can post later in the semester. Overall, the course covers quantum concepts and quantum computing, without very extensive delving into the physics.
+- Overall, the course covers quantum concepts and quantum computing, without very extensive delving into the physics. While coding using the IBM Quantum Compose and Amazon AWS Braket was covered in the course, work done in this regard was only for a midterm or a final, and are not allowed to be provided. Only other such files were either provided by the instructor only for course participants and as such, cannot be provided publicly, or are publicly available, as listed below:
+
+- [IBM Quantum Composer](https://quantum.cloud.ibm.com/docs/en/guides/composer)
+
+- [Amazon AWS Braket](https://aws.amazon.com/braket/)
 
 <br/>
 
 **Machine Learning**, _Python_, Fall 2025
 
-- This class forbids any description of the separate homework material online, even in the barest prompting. But the course covers regression and classification with linear and nonlinear models, and an introduction to neural networks.
+- This class forbids any description of the separate homework material online, even in the barest prompting. But the course covers regression and classification with linear and nonlinear models, and an introduction to neural networks, with focus from the theoretical side.
 
 <br/>
 
 **Software Engineering Languages and Tools**, _Ruby, others_, Fall 2025
 
-- This class requires us to upload our homework materials to GitHub, but privately, and information is not allowed to be shared. However, the focus of this course to learning how to learn languages, with a primary focus on Ruby for Ruby on Rails and teaching concepts of Software as a Service (SaaS).
+- This class requires us to upload our homework materials to GitHub, but privately, and information is not allowed to be shared. However, the focus of this course to learning how to learn languages, with a primary focus on Ruby for Ruby on Rails and teaching concepts of Software as a Service (SaaS), with live app deployment to Heroku.
+
+<br/>
+
+**Software Security**, _TBD_, Spring 2026
+
+- This class will cover including basic security in software applications, additional disclosures and languages we'd be using are TBD.
+
+<br/> 
+
+**Software Engineering Project**, _TBD_, Spring 2026
+
+- This class will cover team development of software applications, additional disclosures and languages we'd be using are TBD. However, this course is designed to build on the class **Software Engineering Languages and Tools**.
+
+<br/>
+
+**Internet of Things**, _TBD_, Spring 2026
+
+- This class will cover the development of internet of things (IoT) devices, additional disclosures and languages we'd be using are TBD.
+
+<br/>
+
+**Electrical and Computer Engineering Senior Design**, _TBD_, Fall 2025 & Spring 2026
+
+- This class involves a final project of a team of 3-4 electrical engineering seniors. My team is a team of four, and details will be released closer to April/May 2026, but my roles are textile/fabric and software oriented.
 
 <br/>
 
 ## Personal or Outside-of-Class Projects
 
-**Interactive Spanish Geography Game**, _Java_, Developing
+**Interactive Spanish Geography Game**, _Java_, Planning
 
-- Need access to laptop, will list shortly
+- From additional experience gained, changing of technological devices to use, and as I finish my last senior year, currently planning the scope of this project and its time allotment.
 
 <br/>
 
@@ -113,3 +161,5 @@ As of July 1st, 2025, I have been updating this page with projects I can access 
 [Lab 7]() An introduction to convolutional neural networks, including involving an optimization and a loss function.
 
 [Lab 8]() An overview of all past topics, where by oneself or in a group, a dataset and model problem is chosen to solve.
+
+[Fall Project]() A group project to analyze the the responses of a real-world AI chatbot.
