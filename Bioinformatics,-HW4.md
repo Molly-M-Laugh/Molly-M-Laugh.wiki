@@ -17,7 +17,7 @@ As an example, let us use 1010 and 10110, with a larger score being more optimal
 
 Then, the D matrix, initialized so that the first row is only left facing gap scores and the first column as only upward facing gap scores, would be (with ties being broken by priority order of upper (U), diagonal (d), lower (L)):
 |   |   |   | 1 | 0 | 1 | 0 |
-| - | - |   | - | - | - | - |
+| - | - | - | - | - | - | - |
 |   |   | 0 | L | L | L | L |
 | 1 |   | U | d | L | L | L |
 | 0 |   | U | U | d | L | L |
@@ -28,7 +28,7 @@ Then, the D matrix, initialized so that the first row is only left facing gap sc
 And a final A matrix of: 
 
 |   |   |     | 1  | 0  | 1  | 0  |
-| - | - |     | -  | -  | -  | -  |
+| - | - |  -  | -  | -  | -  | -  |
 |   |   | 0   | -2 | -4 | -6 | -8 |
 | 1 |   | -2  | 2  | 0  | -2 | -2 |
 | 0 |   | -4  | 0  | 4  | 2  | 0  |
