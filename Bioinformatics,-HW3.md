@@ -9,10 +9,10 @@ Building on the empty m x n 2D matrix created as part of [HW2](https://github.co
 As a separate example of the B matrix, let match = 2 and mismatch = 1. Then for sequences 1010 and 1011, the B matrix would look like:
 
 |   |   | 1 | 0 | 1 | 0 |
-|   |   | - | - | - | - |
-| 1 | - | 2 | 1 | 2 | 1 |
-| 0 | - | 1 | 2 | 1 | 2 |
-| 1 | - | 2 | 1 | 2 | 1 |
+|   | - | - | - | - | - |
+| 1 |   | 2 | 1 | 2 | 1 |
+| 0 |   | 1 | 2 | 1 | 2 |
+| 1 |   | 2 | 1 | 2 | 1 |
 | 1 | - | 2 | 1 | 2 | 1 |
 
 ## Developer and User Documentation
