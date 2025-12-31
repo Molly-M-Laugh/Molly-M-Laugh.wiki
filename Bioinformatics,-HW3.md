@@ -4,7 +4,7 @@
 
 ## Problem Statement
 
-Building on the empty m x n 2D matrix created as part of [HW2](https://github.com/Molly-M-Laugh/Molly-M-Laugh/wiki/Bioinformatics,-HW2), create a method to fill in the B matrix of the Needleman-Wunsch dynamic sequence alignment algorithm. More detail to as how it would be used alongside other matrices is found in [HW4]().
+Building on the empty m x n 2D matrix created as part of [HW2](https://github.com/Molly-M-Laugh/Molly-M-Laugh/wiki/Bioinformatics,-HW2), create a method to fill in the B matrix of the Needleman-Wunsch dynamic sequence alignment algorithm. More detail to as how it would be used alongside other matrices is found in [HW4](https://github.com/Molly-M-Laugh/Molly-M-Laugh/wiki/Bioinformatics,-HW4).
 
 As a separate example of the B matrix, let match = 2 and mismatch = 1. Then for sequences 1010 and 1011, the B matrix would look like:
 
