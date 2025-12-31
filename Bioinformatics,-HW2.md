@@ -4,7 +4,7 @@
 
 ## Problem Statement
 
-Write a method that takes in an alignment string (spaces are mismatches, one certain character is a match) and the values for matches and mismatches, that returns the total score for the string. Then, write a function that creates a 2D m x n matrix with labeled rows and columns, where m is the number of characters of one string input, and n is the number of characters of a second string input. This is preparation for future coding of the Needleman-Wunsch algorithm for dynamically finding alignment scores, also featured and explained in more detail in [HW3]() and [HW4]().
+Write a method that takes in an alignment string (spaces are mismatches, one certain character is a match) and the values for matches and mismatches, that returns the total score for the string. Then, write a function that creates a 2D m x n matrix with labeled rows and columns, where m is the number of characters of one string input, and n is the number of characters of a second string input. This is preparation for future coding of the Needleman-Wunsch algorithm for dynamically finding alignment scores, also featured and explained in more detail in [HW3](https://github.com/Molly-M-Laugh/Molly-M-Laugh/wiki/Bioinformatics,-HW3) and [HW4](https://github.com/Molly-M-Laugh/Molly-M-Laugh/wiki/Bioinformatics,-HW4).
 
 ## Developer and User Documentation
 
