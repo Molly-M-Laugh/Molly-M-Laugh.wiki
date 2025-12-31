@@ -9,9 +9,9 @@ Starting from the templates, write a method that takes in a user input string an
 For additional examples of naive alignment apartment from the prompt:
 
 | Ex 1 | Ex 2   |
-| :-  | :-    |
+| ---  | ---    |
 | 0110 | 101010 |
-| ---  | -    -    |
+| ---  | - -    |
 | 011  | 1111   |
 
 ## Developer and User Documentation
