@@ -89,25 +89,25 @@ As of July 1st, 2025, I have been updating this page with projects I can access 
 
 - _Not all assignments or parts of assignments of this course required coding, only such assignments are listed broadly here._
 
-[Bioinformatics, Lab1](https://github.com/Molly-M-Laugh/Molly-M-Laugh/wiki/Bioinformatics,-Lab1) An intro to using Python for the course in Pycharm, practice with strings, lists, and sorting in Python
+[Bioinformatics, Lab1](https://github.com/Molly-M-Laugh/Molly-M-Laugh/wiki/Bioinformatics,-Lab1), An intro to using Python for the course in Pycharm, practice with strings, lists, and sorting in Python
 
-[Bioinformatics, HW1](https://github.com/Molly-M-Laugh/Molly-M-Laugh/wiki/Bioinformatics,-HW1) A practice in receiving and output of strings, matching strings like in a DNA sequence, in Python
+[Bioinformatics, HW1](https://github.com/Molly-M-Laugh/Molly-M-Laugh/wiki/Bioinformatics,-HW1), A practice in receiving and output of strings, matching strings like in a DNA sequence, in Python
 
-[Bioinformatics, Hw2](https://github.com/Molly-M-Laugh/Molly-M-Laugh/wiki/Bioinformatics,-HW2) Additional Python sequence matching practice, via the Needleman-Wunsch dynamic programming matrix
+[Bioinformatics, Hw2](https://github.com/Molly-M-Laugh/Molly-M-Laugh/wiki/Bioinformatics,-HW2), Additional Python sequence matching practice, via the Needleman-Wunsch dynamic programming matrix
 
-[Bioinformatics, Lab2](https://github.com/Molly-M-Laugh/Molly-M-Laugh/wiki/Bioinformatics,-Lab2) Python exercise in sequence alignment, mainly via biopython
+[Bioinformatics, Lab2](https://github.com/Molly-M-Laugh/Molly-M-Laugh/wiki/Bioinformatics,-Lab2), Python exercise in sequence alignment, mainly via biopython
 
-[Bioinformatics, HW3](https://github.com/Molly-M-Laugh/Molly-M-Laugh/wiki/Bioinformatics,-HW3) A more in-depth Python implementation of the full Needleman-Wunsch matrix and its cost B matrix
+[Bioinformatics, HW3](https://github.com/Molly-M-Laugh/Molly-M-Laugh/wiki/Bioinformatics,-HW3), A more in-depth Python implementation of the full Needleman-Wunsch matrix and its cost B matrix
 
-[Bioinformatics, HW4](https://github.com/Molly-M-Laugh/Molly-M-Laugh/wiki/Bioinformatics,-HW4) A more in-depth Python implementation of the full Needleman-Wunsch matrix and its cost D matrix
+[Bioinformatics, HW4](https://github.com/Molly-M-Laugh/Molly-M-Laugh/wiki/Bioinformatics,-HW4), A more in-depth Python implementation of the full Needleman-Wunsch matrix and its cost D matrix
 
-[Bioinformatics, Lab 4](https://github.com/Molly-M-Laugh/Molly-M-Laugh/wiki/Bioinformatics,-Lab4) A practice in hashes via encoding DNA string codon sequences as the associated amino acid
+[Bioinformatics, Lab 4](https://github.com/Molly-M-Laugh/Molly-M-Laugh/wiki/Bioinformatics,-Lab4), A practice in hashes via encoding DNA string codon sequences as the associated amino acid
 
-[Bioimaging, Lab1](https://github.com/Molly-M-Laugh/Molly-M-Laugh/wiki/Bioimaging,-Lab1) A practice to reintroduce MatLab from what was covered as part of a short freshman year intro course, and the common functions needed for viewing and manipulating images
+[Bioimaging, Lab1](https://github.com/Molly-M-Laugh/Molly-M-Laugh/wiki/Bioimaging,-Lab1), A practice to reintroduce MatLab from what was covered as part of a short freshman year intro course, and the common functions needed for viewing and manipulating images
 
-[Bioimaging, Lab2](https://github.com/Molly-M-Laugh/Molly-M-Laugh/wiki/Bioimaging,-Lab2) A MatLab practice in x-ray attenuation of light intensities
+[Bioimaging, Lab2](https://github.com/Molly-M-Laugh/Molly-M-Laugh/wiki/Bioimaging,-Lab2), A MatLab practice in x-ray attenuation of light intensities
 
-[Bioimaging, Lab3](https://github.com/Molly-M-Laugh/Molly-M-Laugh/wiki/Bioimaging,-Lab3) A MatLab practice in CT forward and back projection
+[Bioimaging, Lab3](https://github.com/Molly-M-Laugh/Molly-M-Laugh/wiki/Bioimaging,-Lab3), A MatLab practice in CT forward and back projection
 
 <br/>
 
@@ -118,21 +118,21 @@ As of July 1st, 2025, I have been updating this page with projects I can access 
 
 [Game Character Class Inheritance](https://github.com/Molly-M-Laugh/Molly-M-Laugh/wiki/SWD-Game-Character-Class-Inheritance) In introduction to Java versus C++, along with a review of class inheritance
 
-[Fraction Class](https://github.com/Molly-M-Laugh/Molly-M-Laugh/wiki/SWD-Fraction-Class) Further introduction to Java, focusing on numerical storage, JUnit
+[Fraction Class](https://github.com/Molly-M-Laugh/Molly-M-Laugh/wiki/SWD-Fraction-Class), Further introduction to Java, focusing on numerical storage, JUnit
 
-[Dynamic Number Converter](https://github.com/Molly-M-Laugh/Molly-M-Laugh/wiki/SWD-Dynamic-Number-Converter) Further introduction to Java, more focus on event handling, having a GUI and testing edge cases
+[Dynamic Number Converter](https://github.com/Molly-M-Laugh/Molly-M-Laugh/wiki/SWD-Dynamic-Number-Converter), Further introduction to Java, more focus on event handling, having a GUI and testing edge cases
 
-[Dynamic Game GUI](https://github.com/Molly-M-Laugh/Molly-M-Laugh/wiki/SWD-Dynamic-Game-GUI) Display of gained GUI/event handling knowledge with a visual spinner
+[Dynamic Game GUI](https://github.com/Molly-M-Laugh/Molly-M-Laugh/wiki/SWD-Dynamic-Game-GUI), Display of gained GUI/event handling knowledge with a visual spinner
 
-[Shape Class Polymorphism](https://github.com/Molly-M-Laugh/Molly-M-Laugh/wiki/SWD-Shape-Class-Polymorpism) Display of Java-based polymorphism from a class hierarchy
+[Shape Class Polymorphism](https://github.com/Molly-M-Laugh/Molly-M-Laugh/wiki/SWD-Shape-Class-Polymorpism), Display of Java-based polymorphism from a class hierarchy
 
-[Multithreading Between Different Classes](https://github.com/Molly-M-Laugh/Molly-M-Laugh/wiki/SWD-Multithreading-Between-Different-Classes) Display of gained multithreading knowledge via a series of classes with restrictions on order of activation
+[Multithreading Between Different Classes](https://github.com/Molly-M-Laugh/Molly-M-Laugh/wiki/SWD-Multithreading-Between-Different-Classes), Display of gained multithreading knowledge via a series of classes with restrictions on order of activation
 
-[Code Translator](https://github.com/Molly-M-Laugh/Molly-M-Laugh/wiki/SWD-Code-Translator) Display of gained networking knowledge via separate windows that can communicate and decode messages between each other
+[Code Translator](https://github.com/Molly-M-Laugh/Molly-M-Laugh/wiki/SWD-Code-Translator), Display of gained networking knowledge via separate windows that can communicate and decode messages between each other
 
-[K-Nearest Neighbor, K-Means Clustering](https://github.com/Molly-M-Laugh/Molly-M-Laugh/wiki/SWD-KNN,-KMeans) Display of simplified coding application with K-Nearest Neighbor and K-Means Clustering along with supporting functions
+[K-Nearest Neighbor, K-Means Clustering](https://github.com/Molly-M-Laugh/Molly-M-Laugh/wiki/SWD-KNN,-KMeans), Display of simplified coding application with K-Nearest Neighbor and K-Means Clustering along with supporting functions
 
-[Recursive Maze](https://github.com/Molly-M-Laugh/Molly-M-Laugh/wiki/SWD-Recursive-Maze) Display of recursion and Java knowledge via traversal of a maze of strings
+[Recursive Maze](https://github.com/Molly-M-Laugh/Molly-M-Laugh/wiki/SWD-Recursive-Maze), Display of recursion and Java knowledge via traversal of a maze of strings
 
 <br/>
 
@@ -166,20 +166,20 @@ As of July 1st, 2025, I have been updating this page with projects I can access 
 
 **Break Through Tech AI Program, Machine Learning Foundations**, _Python_, Summer 2025-Spring 2026
 
-[Fall Project]() A group project to analyze the the responses of a real-world AI chatbot.
+[Fall Project](), A group project to analyze the the responses of a real-world AI chatbot.
 
-[Lab 1]() An introduction to key Python packages for machine learning, such as NumPy, Pandas, and Matplotlib, for analysis and visualization.
+[Lab 1](), An introduction to key Python packages for machine learning, such as NumPy, Pandas, and Matplotlib, for analysis and visualization.
 
-[Lab 2]() An introduction to feature engineering concepts, one hot encoding for non-continuous features, dealing with missing values and outliers (winsorization, deletion, etc.), and identifying correlations.
+[Lab 2](), An introduction to feature engineering concepts, one hot encoding for non-continuous features, dealing with missing values and outliers (winsorization, deletion, etc.), and identifying correlations.
 
-[Lab 3]() A review of data preparation and an introduction to using train_test_split to train decision tree and k-nearest neighbor models and evaluating the models' results.
+[Lab 3](), A review of data preparation and an introduction to using train_test_split to train decision tree and k-nearest neighbor models and evaluating the models' results.
 
-[Lab 4]() A comparison of a handmade logistic regression model with added labels versus the sci-kit learn implementation.
+[Lab 4](), A comparison of a handmade logistic regression model with added labels versus the sci-kit learn implementation.
 
-[Lab 5]() A comparison of varying hyperparameters with the sci-kit learn logisitic regression model via GridSearchCV, precision-recall curve/ROC, and AUC, and saving the model to a PKL file.
+[Lab 5](), A comparison of varying hyperparameters with the sci-kit learn logisitic regression model via GridSearchCV, precision-recall curve/ROC, and AUC, and saving the model to a PKL file.
 
-[Lab 6]() A comparison of random forest and gradient boosted decision tree models (with changes in hyperparameters).
+[Lab 6](), A comparison of random forest and gradient boosted decision tree models (with changes in hyperparameters).
 
-[Lab 7]() An introduction to convolutional neural networks, including involving an optimization and a loss function.
+[Lab 7](), An introduction to convolutional neural networks, including involving an optimization and a loss function.
 
-[Lab 8]() An overview of all past topics, where by oneself or in a group, a dataset and model problem is chosen to solve.
+[Lab 8](), An overview of all past topics, where by oneself or in a group, a dataset and model problem is chosen to solve.
