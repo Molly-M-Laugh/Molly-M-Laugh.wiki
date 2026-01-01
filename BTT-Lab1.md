@@ -14,4 +14,4 @@ The main content of these cells contain exercises in lists, numpy array creation
 
 ## CodeDocs, Source Code
 
-This program does allow sharing of the Jupyter notebook materials of the Summer lab publicly or privately. Thus, code will be made available once notebooks and the associated datasets are relabeled and organized into a new public repository after all English wikis are created.
+This program does allow sharing of the Jupyter notebook materials of the Summer lab publicly or privately. Thus, code is available under BTT-Summer, but without the datasets. Additionally for this lab, I had issues with turning in the assignment, and while a picture was saved, my notebook had been reset, and so prior to finalizing this wiki page, I refilled out the notebook template.
