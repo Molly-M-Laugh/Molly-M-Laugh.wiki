@@ -116,7 +116,7 @@ As of July 1st, 2025, I have been updating this page with projects I can access 
 - _Due to the privacy policies of the course, it appears we can talk about assignments, but we should not go into depth/display code publicly in order to not aid in cheating by future course participants. Therefore, I will be stating what projects I did, but with slightly different names to make it not directly searchable, and some descriptions will be broader as to avoid implementation hints on at least the harder problems._
 - _However, as part of the course, we did have to make in-depth GitLab wiki pages in a similar style to all current project page layouts, which I have been using as the basis of my wiki page design for all pages liked from here._
 
-[Game Character Class Inheritance](https://github.com/Molly-M-Laugh/Molly-M-Laugh/wiki/SWD-Game-Character-Class-Inheritance) In introduction to Java versus C++, along with a review of class inheritance
+[Game Character Class Inheritance](https://github.com/Molly-M-Laugh/Molly-M-Laugh/wiki/SWD-Game-Character-Class-Inheritance), In introduction to Java versus C++, along with a review of class inheritance
 
 [Fraction Class](https://github.com/Molly-M-Laugh/Molly-M-Laugh/wiki/SWD-Fraction-Class), Further introduction to Java, focusing on numerical storage, JUnit
 
@@ -166,20 +166,20 @@ As of July 1st, 2025, I have been updating this page with projects I can access 
 
 **Break Through Tech AI Program, Machine Learning Foundations**, _Python_, Summer 2025-Spring 2026
 
-[Fall Project](), A group project to analyze the the responses of a real-world AI chatbot.
+[Fall Project](https://github.com/Molly-M-Laugh/Molly-M-Laugh/wiki/BTT-Fall-Project), A group project to analyze the the responses of a real-world AI chatbot.
 
-[Lab 1](), An introduction to key Python packages for machine learning, such as NumPy, Pandas, and Matplotlib, for analysis and visualization.
+[Lab 1](https://github.com/Molly-M-Laugh/Molly-M-Laugh/wiki/BTT-Lab1), An introduction to key Python packages for machine learning, such as NumPy, Pandas, and Matplotlib, for analysis and visualization.
 
-[Lab 2](), An introduction to feature engineering concepts, one hot encoding for non-continuous features, dealing with missing values and outliers (winsorization, deletion, etc.), and identifying correlations.
+[Lab 2](https://github.com/Molly-M-Laugh/Molly-M-Laugh/wiki/BTT-Lab2), An introduction to feature engineering concepts, one hot encoding for non-continuous features, dealing with missing values and outliers (winsorization, deletion, etc.), and identifying correlations.
 
-[Lab 3](), A review of data preparation and an introduction to using train_test_split to train decision tree and k-nearest neighbor models and evaluating the models' results.
+[Lab 3](https://github.com/Molly-M-Laugh/Molly-M-Laugh/wiki/BTT-Lab3), A review of data preparation and an introduction to using train_test_split to train decision tree and k-nearest neighbor models and evaluating the models' results.
 
-[Lab 4](), A comparison of a handmade logistic regression model with added labels versus the sci-kit learn implementation.
+[Lab 4](https://github.com/Molly-M-Laugh/Molly-M-Laugh/wiki/BTT-Lab4), A comparison of a handmade logistic regression model with added labels versus the sci-kit learn implementation.
 
-[Lab 5](), A comparison of varying hyperparameters with the sci-kit learn logisitic regression model via GridSearchCV, precision-recall curve/ROC, and AUC, and saving the model to a PKL file.
+[Lab 5](https://github.com/Molly-M-Laugh/Molly-M-Laugh/wiki/BTT-Lab5), A comparison of varying hyperparameters with the sci-kit learn logisitic regression model via GridSearchCV, precision-recall curve/ROC, and AUC, and saving the model to a PKL file.
 
-[Lab 6](), A comparison of random forest and gradient boosted decision tree models (with changes in hyperparameters).
+[Lab 6](https://github.com/Molly-M-Laugh/Molly-M-Laugh/wiki/BTT-Lab6), A comparison of random forest and gradient boosted decision tree models (with changes in hyperparameters).
 
-[Lab 7](), An introduction to convolutional neural networks, including involving an optimization and a loss function.
+[Lab 7](https://github.com/Molly-M-Laugh/Molly-M-Laugh/wiki/BTT-Lab7), An introduction to convolutional neural networks, including involving an optimization and a loss function.
 
-[Lab 8](), An overview of all past topics, where by oneself or in a group, a dataset and model problem is chosen to solve.
+[Lab 8](https://github.com/Molly-M-Laugh/Molly-M-Laugh/wiki/BTT-Lab8), An overview of all past topics, where by oneself or in a group, a dataset and model problem is chosen to solve.
