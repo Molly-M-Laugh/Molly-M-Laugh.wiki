@@ -4,7 +4,7 @@
 
 ## Problem Statement
 
-Follow the Jupyter Notebook internal instructions and code templates to fulfill the knowledge goal of this week's Summer lab as part of the Machine Learning Foundations course. This week's goal is establishing a base foundation in Python functions and methods.
+Follow the Lab 1 Jupyter Notebook internal instructions and code templates to fulfill the knowledge goal of this week's Summer lab as part of the Machine Learning Foundations course. This week's goal is establishing a base foundation in Python functions and methods.
 
 ## Developer and User Documentation
 
