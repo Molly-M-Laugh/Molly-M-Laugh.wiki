@@ -6,21 +6,21 @@ As of July 1st, 2025, I have been updating this page with projects I can access 
 
 ## Classwork:
 
-**Internet of Things**, _TBD_, Spring 2026
+**Internet of Things**, _JavaScript(NodeJS), C++ (Raspberry Pi, Arduino)_, Spring 2026
 
-- _This class will cover the development of internet of things (IoT) devices, additional disclosures and languages we'd be using are TBD._
+- _This class covers the development of internet of things (IoT) devices, and will commence a group project mid-semester._
 
 <br/>
 
-**Software Engineering Project**, _TBD_, Spring 2026
+**Software Engineering Project**, _Kotlin, C++, Swift_, Spring 2026
 
-- _This class will cover team development of software applications, additional disclosures and languages we'd be using are TBD. However, this course is designed to build on the class **Software Engineering Languages and Tools**._
+- _This class will cover team development of software applications, as a continuation of the class **Software Engineering Languages and Tools**. Additional disclosures on the project in development with a team are TBD but it is a mobile platform based on Computer Vision. _
 
 <br/>
 
 **Software Security**, _TBD_, Spring 2026
 
-- _This class will cover including basic security in software applications, additional disclosures and languages we'd be using are TBD._
+- _This class covers basic security in software applications, and any languages we'd be using are TBD, but currently we are doing a command line driven key encoding project._
 
 <br/> 
 
