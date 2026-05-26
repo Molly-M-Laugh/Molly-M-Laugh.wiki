@@ -10,7 +10,7 @@ As of July 1st, 2025, I have been updating this page with projects I can access 
 
 - _For the majority the class, we did a series of labs in all the languages and may not be included. However, while it would require group permission to share code for a project done at the end of class, we can discuss it._
 
-- [Ping Iowa City]() A Mobile WiFi Scanner and Accompanying Analytics-Displaying Website
+- [Ping Iowa City](https://github.com/Molly-M-Laugh/Molly-M-Laugh/wiki/Ping-Iowa-City) A Mobile WiFi Scanner and Accompanying Analytics-Displaying Website
 
 <br/>
 
