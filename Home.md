@@ -16,7 +16,7 @@ As of July 1st, 2025, I have been updating this page with projects I can access 
 
 **Software Engineering Project**, _Kotlin, C++, Swift_, Spring 2026
 
-- [SlamNav]() An Android and iOS Compatible App for Indoor Navigation
+- [SlamNav](https://github.com/Molly-M-Laugh/Molly-M-Laugh/wiki/SlamNav) An Android and iOS Compatible App for Indoor Navigation
 
 <br/>
 
