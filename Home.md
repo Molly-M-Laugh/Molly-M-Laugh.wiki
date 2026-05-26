@@ -1,33 +1,35 @@
 Welcome to my wiki page, where you'll find a catalog of all my past and current projects! Due to some course restrictions on code, that they either not be uploaded or be kept private, descriptions of the assignment implementations will be added, but without code. 
 
-As of July 1st, 2025, I have been updating this page with projects I can access according to any restrictions (as have been waiting for a laptop fix for certain projects due to that device having my compiler applications). As of the end of 2025 and beginning of 2026, I will also be working on adding page translations for the other languages I know and adding pages for projects that had been delayed due to tech issues.
+As of July 1st, 2025, I have been updating this page with projects I can access according to any restrictions (as have been waiting for a laptop fix for certain projects due to that device having my compiler applications). At my leisure in 2026 and onward, I will also be working on adding page translations for the other languages I know and adding pages for projects that had been delayed due to tech issues.
 
 # Projects
 
 ## Classwork:
 
-**Internet of Things**, _JavaScript(NodeJS), C++ (Raspberry Pi, Arduino)_, Spring 2026
+**Internet of Things**, _JavaScript(NodeJS), C++ and Python (Raspberry Pi, Arduino)_, Spring 2026
 
-- _This class covers the development of internet of things (IoT) devices, and will commence a group project mid-semester._
+- _For the majority the class, we did a series of labs in all the languages and may not be included. However, while it would require group permission to share code for a project done at the end of class, we can discuss it._
+
+- [Ping Iowa City]() A Mobile WiFi Scanner and Accompanying Analytics-Displaying Website
 
 <br/>
 
 **Software Engineering Project**, _Kotlin, C++, Swift_, Spring 2026
 
-- _This class will cover team development of software applications, as a continuation of the class **Software Engineering Languages and Tools**. Additional disclosures on the project in development with a team are TBD but it is a mobile platform based on Computer Vision. _
+- [SlamNav]() An Android and iOS Compatible App for Indoor Navigation
 
 <br/>
 
-**Software Security**, _TBD_, Spring 2026
+**Software Security**, _Linux_, Spring 2026
 
-- _This class covers basic security in software applications, and any languages we'd be using are TBD, but currently we are doing a command line driven key encoding project._
+- _This class covers basic security in software applications, and to allow us to do some basic, controlled applications of software security without compromising our devices was made and provided to us. The work was done via a Docker container emulating a Linux environment, and covered concepts like stack overflow or asymmetric keys. However, it was explicitly stated we were not allowed to share the commands and files used._
 
 <br/> 
 
 
-**Electrical and Computer Engineering Senior Design**, _TBD_, Fall 2025 & Spring 2026
+**Electrical and Computer Engineering Senior Design**, _NodeJS (V20), Angular (V20)_, Fall 2025 & Spring 2026
 
-- _This class involves a final project of a team of 3-4 electrical engineering seniors. My team is a team of four, and details will be released closer to April/May 2026, but my roles are textile/fabric and software oriented._
+- _This class involves a final project of a team of 3-4 electrical engineering seniors. My team was a team of four, with my roles covering textiles and software (website and PostgreSQL). This work is publicly available as per course requirements found [here](https://github.com/Molly-M-Laugh/Senior-Final), and the ReadMe will be updated rather than a Wiki._
 
 <br/>
 
